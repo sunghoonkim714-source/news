@@ -1,0 +1,79 @@
+name: Daily AI News Clipping
+
+on:
+  schedule:
+    # 매일 06:00 KST (= 21:00 UTC 전날). GitHub 스케줄은 몇 분~수십 분 늦게 시작될 수 있다.
+    - cron: "0 21 * * *"
+  workflow_dispatch: {}   # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: daily-clipping
+  cancel-in-progress: false
+
+jobs:
+  clipping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 날짜 설정 (KST)
+        run: |
+          echo "TODAY=$(TZ=Asia/Seoul date +%Y%m%d)" >> "$GITHUB_ENV"
+          echo "TODAY_LABEL=$(TZ=Asia/Seoul date +%Y-%m-%d)" >> "$GITHUB_ENV"
+
+      - name: 티어1 후보 기사 수집 (최근 24시간)
+        run: |
+          mkdir -p "$TODAY"
+          python ai-news-clipping/scripts/fetch_candidates.py -o "$TODAY/candidates.json"
+          n=$(python -c "import json;print(len(json.load(open('$TODAY/candidates.json'))))")
+          if [ "$n" -lt 30 ]; then
+            echo "후보가 적어 48시간으로 확장"
+            python ai-news-clipping/scripts/fetch_candidates.py --hours 48 -o "$TODAY/candidates.json"
+          fi
+
+      - name: Claude가 10건 선별·요약 후 HTML 생성
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: >-
+            --max-turns 60
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,Bash(python:*),Bash(python3:*),Bash(ls:*),Bash(cat:*),Bash(mkdir:*)"
+          prompt: |
+            `ai-news-clipping/SKILL.md`를 읽고 그 지침(Context·Role·Tools·Workflow·Rubric·Guardrail)을 그대로 따라 오늘자 AI 뉴스 클리핑을 만들어라.
+
+            - 오늘 날짜(KST): ${{ env.TODAY_LABEL }}, 작업 폴더: `${{ env.TODAY }}/`
+            - 후보 기사는 이미 `${{ env.TODAY }}/candidates.json`에 수집되어 있다 (Step 2 완료). 다시 수집하지 말고 이 파일에서 시작한다.
+            - 정확히 10건을 고르고, 중요한 사건은 WebSearch(mode: extended)로 세부 사실을 확인한다. 확인되지 않은 사실은 쓰지 않는다.
+            - `${{ env.TODAY }}/clipping_data.json`을 스키마대로 저장한 뒤 다음 명령으로 HTML을 만든다:
+              python ai-news-clipping/scripts/build_collage.py ${{ env.TODAY }}/clipping_data.json -o ${{ env.TODAY }}/ai_news_clipping_${{ env.TODAY }}.html
+            - Rubric을 점검해 Fail 항목을 고친다. git 커밋·푸시는 하지 않는다 (다음 단계에서 처리).
+
+      - name: 결과 확인
+        run: |
+          f="$TODAY/ai_news_clipping_$TODAY.html"
+          test -s "$f" || { echo "::error::$f 가 생성되지 않았습니다"; exit 1; }
+          python - <<PY
+          import json; d=json.load(open("$TODAY/clipping_data.json", encoding="utf-8"))
+          print("기사 수:", len(d["articles"]))
+          PY
+
+      - name: 커밋 & 푸시
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$TODAY"
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -m "AI 뉴스 클리핑 $TODAY_LABEL"
+          git pull --rebase origin main
+          git push origin HEAD:main
