@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 17일 (목)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 17일 (목)</span>
+    <span>수집 범위: 2026-12-16 16:00 ~ 2026-12-17 16:00 KST</span>
+    <span>기사 10건 · Tier 1 10건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>규제·소송이 AI를 조이는 사이, 칩과 자금을 둘러싼 쟁탈전은 더 거세졌다.</div>
+  <main class="board">
+<article class="clip feat mast-blackletter" style="--bg:#fbfbf8;--fg:#111111;--ac:#111111;--rot:0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The New York Times</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>美 4개 주, AI 빅테크에 &#x27;초위험 활동&#x27; 소송</h2>
+  <div class="orig">States Sue A.I. Companies Over ‘Ultrahazardous Activity’</div>
+  <ol class="sum"><li>로드아일랜드·켄터키·뉴햄프셔·뉴멕시코 주가 OpenAI·Anthropic·구글·메타와 딥시크 등 중국 기업을 연방법원에 제소했다.</li><li>최첨단 AI 개발을 &#x27;초위험 활동&#x27;으로 규정하고, 독립 감시기관이 안전을 판정할 때까지 고위험 모델 학습·출시 금지를 요구했다.</li><li>금전 배상 없이 개발 중단을 노린 첫 주 정부 공동소송으로, 가처분 인용 여부가 프런티어 AI 개발 속도를 좌우할 수 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5" target="_blank" rel="noopener noreferrer">출처: The New York Times ↗</a>
+    <span class="date">2026-12-16</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, BBC, Associated Press, The Guardian, Axios</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fbfbf8;--fg:#111111;--ac:#111111;--rot:0.90deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The New York Times</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>구글, 10억 달러 내고 학교에 &#x27;AI 끄기&#x27; 허용</h2>
+  <div class="orig">Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.</div>
+  <ol class="sum"><li>구글이 FTC와 합의해 10억 달러를 내고, 학교가 검색의 AI 모드를 끌 수 있게 하기로 했다.</li><li>어린이·학교에 AI 기능을 밀어붙였다는 혐의에 대한 합의로, BBC는 이를 &#x27;기록적&#x27; 금액이라고 전했다.</li><li>학생이 AI 없이 검색할 권리가 처음 제도화된 사례로, 교육 시장의 AI 기본 탑재 관행에 제동이 걸렸다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5" target="_blank" rel="noopener noreferrer">출처: The New York Times ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, Financial Times, BBC, Bloomberg, Associated Press</div>
+</article>
+<article class="clip wide mast-blackletter" style="--bg:#fbfbf8;--fg:#111111;--ac:#111111;--rot:1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The New York Times</span>
+    <span class="cat" style="background:#2f6fde">기업</span>
+  </header>
+  <h2>뉴욕 검찰총장, 엔비디아 조사 착수</h2>
+  <div class="orig">Letitia James, NY Attorney General, Opens Nvidia Investigation</div>
+  <ol class="sum"><li>레티샤 제임스 뉴욕주 검찰총장이 젠슨 황 CEO 스캔들과 관련해 엔비디아 조사를 시작했다.</li><li>로이터에 따르면 조사는 황 CEO의 사생활 문제를 이사회가 얼마나 알았는지에 초점을 맞추고 있다.</li><li>FT는 엔비디아 주가가 10월 최고점 대비 절반으로 떨어졌다고 보도했으며, 상원은 러트닉 상무장관 청문회를 앞두고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5" target="_blank" rel="noopener noreferrer">출처: The New York Times ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, Bloomberg, Associated Press, Financial Times</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fff1e5;--fg:#33302e;--ac:#990f3d;--rot:1.80deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Financial Times</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>Anthropic, 170억 달러 엔비디아 칩 금융 추진</h2>
+  <div class="orig">Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal</div>
+  <ol class="sum"><li>Anthropic이 엔비디아 칩 구매를 위해 약 170억 달러 규모 금융을 골드만삭스·아폴로·블랙스톤과 협의 중이다.</li><li>블룸버그는 엔비디아가 올해 발표한 5,000억 달러 파트너십에서 나온 첫 거래라고 전했고, 구조는 아직 유동적이다.</li><li>공급사가 고객 자금을 뒷받침하는 &#x27;순환 금융&#x27; 논란이 다시 불거지고 있다고 블룸버그는 지적했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5" target="_blank" rel="noopener noreferrer">출처: Financial Times ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, Reuters, The Information</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:1.80deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>OpenAI 추가 신용 확보에 은행들 &#x27;난색&#x27;</h2>
+  <div class="orig">EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say</div>
+  <ol class="sum"><li>로이터 단독에 따르면 OpenAI가 추가 신용한도를 요청했으나 은행들의 저항에 부딪혔다.</li><li>디 인포메이션은 OpenAI 경영진이 내년 봄 IPO 가능성을 논의했다고 보도했다.</li><li>FT는 연준 고위 인사가 AI 붐이 금융 안정을 위협할 수 있다고 경고했다고 전해, AI 자금줄에 대한 경계가 커지고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · The Information, Financial Times</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fbfbf8;--fg:#111111;--ac:#111111;--rot:-0.90deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The New York Times</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>엔비디아 끊긴 中 AI 기업들, &#x27;총알받이&#x27; 우려</h2>
+  <div class="orig">Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’</div>
+  <ol class="sum"><li>NYT는 엔비디아 칩 접근이 막힌 중국 AI 기업들이 경쟁에서 &#x27;총알받이&#x27;가 될까 우려한다고 보도했다.</li><li>로이터는 중국 기업들이 미국과 &#x27;숨바꼭질&#x27;하며 칩을 확보하려 한다고 전했고, WSJ·WP는 중국군의 금지 칩 조달 정황을 보도했다.</li><li>중국은 트럼프·시진핑 만찬에서 칩 &#x27;협력&#x27;에 합의했다고 밝혔지만 백악관은 정책 변화를 부인해 혼선이 이어진다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5" target="_blank" rel="noopener noreferrer">출처: The New York Times ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, The Wall Street Journal, The Washington Post, Bloomberg</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>스페이스X, 브로드컴과 자체 AI 칩 개발</h2>
+  <div class="orig">EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say</div>
+  <ol class="sum"><li>로이터 단독에 따르면 스페이스X가 브로드컴과 손잡고 자체 AI 칩을 개발 중이다.</li><li>디 인포메이션은 이를 &#x27;엔비디아 대안&#x27; 확보 시도로 규정했다.</li><li>구글·아마존·메타에 이어 또 하나의 대형 AI 수요처가 맞춤형 칩으로 이동해 엔비디아 의존 구조에 균열이 생기고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, The Information</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:1.35deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>TSMC, 텍사스에 226억 달러 신규 공장</h2>
+  <div class="orig">TSMC confirms new $22.6 billion factory in Texas</div>
+  <ol class="sum"><li>TSMC가 텍사스에 226억 달러 규모의 신규 반도체 공장 건설을 확정했다.</li><li>NYT는 TSMC와 삼성의 증설로 텍사스가 미국 반도체 거점으로 부상하고 있다고 분석했다.</li><li>같은 날 마이크론·애플의 85억 달러 미국산 메모리 계약도 나와, AI 수요가 미국 내 제조 투자를 끌어당기는 흐름이 뚜렷하다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · The New York Times, The Information</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:-1.80deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>AI 해킹 물결, 美 법무부까지 뚫려</h2>
+  <div class="orig">US Justice Department breached as part of AI-powered hacking wave</div>
+  <ol class="sum"><li>로이터는 미국 법무부가 AI 기반 해킹 공세의 일환으로 침해당했다고 보도했다.</li><li>호주에선 울워스 온라인몰이 2027년까지 재개되지 못하고, 뉴질랜드는 생필품 비축을 권고했으며 올스테이트 장애도 AI 공격 탓으로 지목됐다.</li><li>영국 총리는 AI 주도 사이버공격이 은행 계좌 접근을 끊을 수 있다고 경고해, AI 보안이 국가 안보 의제로 올라섰다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, Associated Press, BBC, The Guardian</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fff1e5;--fg:#33302e;--ac:#990f3d;--rot:0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Financial Times</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>OpenAI &#x27;스카이다이브&#x27;, 소비자 AI의 새 돌파구</h2>
+  <div class="orig">OpenAI’s Skydive hailed as new breakthrough in consumer AI</div>
+  <ol class="sum"><li>OpenAI가 14일 말이나 글로 지시하면 AI가 맥 컴퓨터를 직접 조작하는 &#x27;스카이다이브&#x27;를 ChatGPT에 내놨다.</li><li>기존 컴퓨터 조작 기능보다 10배 이상 빠르다는 것이 OpenAI 설명으로, 우선 맥 앱의 Pro·Business Premium 사용자에게 제공된다.</li><li>FT는 소비자 AI의 새 돌파구로 평가했고, 더버지는 &#x27;AI 컴퓨터의 미래상&#x27;이라고 표현했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGVYeGRQdElSenhKLTN6ZVFaU3Q0dDRhT09QdnZUZVZveDFhWHFaRFFGUmVkZl9wMHc5OFlwSTBVNWxGXzJnak0zU1h4dFpUU2d1SGdtdXFrZGwxTjN4SEoyb3JrMmowaWtHUlBBZTFjYkYzY1lwQXdCUHNWNVFyME56LTI?oc=5" target="_blank" rel="noopener noreferrer">출처: Financial Times ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · The Verge</div>
+</article></main>
+  <div class="note">
+    출처 매체: Financial Times · Reuters · The New York Times<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>

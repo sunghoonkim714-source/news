@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 10일 (목)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 10일 (목)</span>
+    <span>수집 범위: 2026-12-09 16:47 ~ 2026-12-10 16:47 KST</span>
+    <span>기사 12건 · Tier 1 12건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>엔비디아 스캔들이 규제·수출통제·여론을 한꺼번에 흔드는 가운데, AI발 사이버 공격이 현실의 공공 인프라를 멈춰 세웠다.</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#2f6fde">기업</span>
+  </header>
+  <h2>엔비디아, 젠슨 황 연봉 1달러로 삭감…&#x27;중대한 벌금&#x27; 가능성 공시</h2>
+  <div class="orig">Nvidia slashes Huang&#x27;s salary to $1 as chipmaker details mounting legal woes</div>
+  <ol class="sum"><li>엔비디아가 지연됐던 분기보고서(10-Q)를 제출하며 젠슨 황 CEO의 기본급을 2028회계연도 말까지 1달러로 낮췄다고 밝혔다.</li><li>대만 고객사 관련 수출통제 조사로 &#x27;중대할 수 있는&#x27; 벌금 가능성을 공시했고, 메가스피드 건으로 소환장을 받았다고 FT는 전했다.</li><li>SEC·법무부·상무부 등이 동시에 조사 중으로, 지배구조 리스크가 AI 대장주 신뢰의 변수로 떠올랐다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, Financial Times, The New York Times, BBC, Associated Press</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:0.00deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>AI 활용 공격, 미국 17개 주 실업급여 시스템 강타</h2>
+  <div class="orig">AI attacks hit at least 17 states&#x27; unemployment systems and 7 take portals offline, AP source says</div>
+  <ol class="sum"><li>최근 6일간 AI를 이용한 공격이 최소 17개 주의 실업급여 시스템을 노렸고 7개 주는 포털을 내렸다고 AP가 정부 관계자를 인용해 보도했다.</li><li>미 노동부는 9일 주 정부 관계자들과 긴급회의를 열었으며, 오프라인 사이트가 모두 같은 공격과 관련됐는지는 아직 불분명하다.</li><li>같은 날 트럼프 대통령이 AI 해킹 대응 회의를 여는 등 &#x27;AI발 사이버 위협&#x27;이 공공 인프라 의제로 올라섰다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, The Washington Post, Bloomberg</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#111111;--fg:#f5f5f5;--ac:#ff7a00;--rot:0.00deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Bloomberg</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>Nscale, 앤트로픽용 450억 달러 데이터센터 공사 중단</h2>
+  <div class="orig">Nscale Pauses Work on Anthropic Data Center After Cash Crunch</div>
+  <ol class="sum"><li>엔비디아가 투자한 영국 Nscale이 앤트로픽에 공급할 미 웨스트버지니아 데이터센터 공사를 자금 조달이 끝날 때까지 멈춘다.</li><li>앤트로픽은 6년간 약 450억 달러를 쓰기로 계약했지만, 엔비디아의 신용보강 지연과 IPO 연기로 자금난이 커졌다고 블룸버그는 전했다.</li><li>회사는 내년 1분기 자금 조달 완료를 기대하나, AI 인프라 투자의 &#x27;돈줄&#x27; 리스크를 보여주는 사례로 주목된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic" target="_blank" rel="noopener noreferrer">출처: Bloomberg ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Financial Times, The Wall Street Journal, Reuters, The Information</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:0.45deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>앤트로픽, 클로드로 암호 해독 기법 개발 금지</h2>
+  <div class="orig">Anthropic bans Claude from being used to crack encryption</div>
+  <ol class="sum"><li>앤트로픽이 이용정책을 바꿔 널리 쓰이는 암호(양자내성 암호 포함)를 깨는 새 방법을 클로드로 개발하는 것을 금지했다.</li><li>자사 내부 모델이 일부 암호 수학의 약점을 찾아낸 뒤 나온 조치로, 검증된 보안 연구자에게도 적용된다고 보도됐다.</li><li>암호 기능 구현이나 버그 찾기는 계속 허용되며, AI 연구소들의 &#x27;위험 연구 자율 제한&#x27; 흐름을 보여준다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · BBC, The Wall Street Journal, The Economist</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fbfbf8;--fg:#111111;--ac:#111111;--rot:0.90deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The New York Times</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>미국, 엔비디아 칩 중국 우회 반출 혐의로 중국인 임원 기소</h2>
+  <div class="orig">U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China</div>
+  <ol class="sum"><li>미 당국이 싱가포르 클라우드 업체 메가스피드를 위해 엔비디아 AI 칩을 중국으로 빼돌린 혐의로 중국인 임원을 기소했다.</li><li>메가스피드는 해당 인물에게 자사를 대리할 권한을 준 적이 없다고 부인했고, 엔비디아는 2025년 이 회사를 출하 금지 명단에 올린 바 있다.</li><li>루비오 국무장관이 칩 유출 경위 검토를 요구했으며, 부처 간 이견도 있다고 NYT는 전했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5aXNlN1dPSkVXRjFWcDRHbng0MWNpYWVzeEZJYWc2bVFFSUMxTmRnQURNMUZpa3NnMjFVSl9DSURuSkstZEZGMWUtemY1NXBVc2RDUUM0elpKU19KZ3J2dkxSbFRvVV9vUFlQTjJRNVVCbElxb25Mdmw1eWc?oc=5" target="_blank" rel="noopener noreferrer">출처: The New York Times ↗</a>
+    <span class="date">2026-12-09</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, The Wall Street Journal, Associated Press, BBC</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#111111;--fg:#f5f5f5;--ac:#ff7a00;--rot:1.80deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Bloomberg</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>엔비디아 칩·ASML 장비 대중 수출규제, 의회 통과 임박</h2>
+  <div class="orig">US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress</div>
+  <ol class="sum"><li>엔비디아 AI 칩과 ASML 반도체 장비의 대중국 판매를 더 조이는 법안이 국방수권법(NDAA)에 실려 의회 통과를 앞뒀다고 블룸버그가 보도했다.</li><li>블랙웰급 칩의 중국 판매를 최소 18개월 막는 &#x27;AI 오버워치법&#x27; 등이 포함되며, ASML 관련 조항은 협상 중 완화됐다.</li><li>엔비디아 스캔들이 규제 여론을 키운 가운데, 네덜란드 장관이 막판 저지를 위해 워싱턴을 찾았다고 AP는 전했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5" target="_blank" rel="noopener noreferrer">출처: Bloomberg ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, Associated Press</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#f7f3ea;--fg:#222222;--ac:#0274b6;--rot:-0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Wall Street Journal</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>워런 의원 &quot;사람 해친 AI 경영진, 징역형도 가능해야&quot;</h2>
+  <div class="orig">Exclusive | Elizabeth Warren&#x27;s Next Target: AI Companies</div>
+  <ol class="sum"><li>엘리자베스 워런 상원의원이 연설에서 AI가 사람에게 해를 끼치면 경영진이 징역형을 포함한 책임을 져야 한다고 주장했다.</li><li>AI 전담 연방기관 신설, 기업 내 정부 감독관 배치, 자기개선형 프런티어 모델 개발 금지 등을 함께 제안했다.</li><li>내년 1월 새 의회에서 민주당이 추진할 강경 AI 규제의 예고편으로 받아들여지고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUhodXNtZlVPS0hhRDJYcHJzZXlTZ0w3WVllYUhRLWMzLUwwbzNDa1pDZUVuUXdnanJyX2QtMEQ5MTlLcVFKUWxSUHpqNV9RWk92eU5oM0ZJMWk5TjZqNGFsQ3phUlF1azlVbXQxaFJyckNnQ2NBZFo3dVBLeGgtdTdOSUhZNS0xQVZoM0wyZUJxUQ?oc=5" target="_blank" rel="noopener noreferrer">출처: The Wall Street Journal ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, The Guardian</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:-1.35deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>영국 경쟁당국, 왓츠앱 &#x27;AI 에이전트 차단&#x27; 메타 조사</h2>
+  <div class="orig">Britain probes Meta over access for rival AI agents on WhatsApp</div>
+  <ol class="sum"><li>영국 경쟁시장청(CMA)이 메타가 왓츠앱에서 경쟁 AI 에이전트를 막고 자사 &#x27;Muse&#x27;를 밀어줬는지 시장지배력 남용 조사에 착수했다.</li><li>CMA는 조사 기간 동안 기존 이용 조건을 되살리는 임시조치를 검토 중이며, 메타는 혐의를 부인했다.</li><li>EU도 같은 사안으로 메타를 압박하고 있어, 메신저가 AI 에이전트의 새 경쟁 무대가 됐음을 보여준다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWY0UzFwd2RYNVVmX1MxQi1kTWtYOHEwTTNNVXMwSTBNLUJMenBXcVBJcXJSc3NDQUE0ZlNjYnhLZ3BDMVpqYmZ0SVI0R2ctbVlEb2YwNmJtMUEwTVI0VzhNckJ6NXpreFBXYS0xNk9EdU5qS3VVQVhPRVFadDFtd2NJV253N0t3eEZLV0tBY2c5T193N3FYVDkwdGE0RTBuanlsd2ZaUjRZc3NDLVJB?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, Associated Press, The Wall Street Journal</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fff1e5;--fg:#33302e;--ac:#990f3d;--rot:-0.45deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Financial Times</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>EU &quot;AI 에이전트가 사람을 해고하게 두지 않겠다&quot;</h2>
+  <div class="orig">EU to ensure nobody gets fired by an AI agent</div>
+  <ol class="sum"><li>EU 집행위원회가 해고 결정을 알고리즘이 아닌 사람이 내리도록 하는 내용을 &#x27;양질의 일자리법&#x27; 초안에 담았다고 FT가 보도했다.</li><li>법안은 15일 발표될 예정이며, 노조 등 노동자 대표가 알고리즘 관리 시스템 검토를 요구할 수 있는 조항도 거론된다.</li><li>플랫폼노동지침에서 출발한 &#x27;인간의 최종 결정&#x27; 원칙이 일반 사업장 전반으로 넓어질지 주목된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHY1TklWU2pORjZzS3JSSTRBNC1jY1pvMkFZc09zLXFaM08xZl90cWxVWTR6dkg3X0VKRUl5dzFtdTVOZ1F5Q19wLVNPcWcyQll4Nk1tb2tUN0lyN2NlQTEyNUs2WlpRMFFuSUh1dktvSmlkZG8yODlaX2F1aXk1bVp6ZXM?oc=5" target="_blank" rel="noopener noreferrer">출처: Financial Times ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:-1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>브로드컴, AI 칩 매출 245% 급증…실적·전망 모두 예상 상회</h2>
+  <div class="orig">Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand</div>
+  <ol class="sum"><li>브로드컴의 4분기 매출이 약 354억 달러로 시장 예상을 넘었고, AI 칩 매출은 1년 새 245% 늘어난 223억 달러를 기록했다.</li><li>구글 등 빅테크용 맞춤형 AI 가속기(XPU)가 AI 매출의 약 75%를 차지했으며, 다음 분기 매출 전망도 예상치를 웃돌았다.</li><li>2027회계연도 AI 매출 전망을 상향했다고 로이터는 전했으나, 시장의 AI 투자 과열 우려는 여전하다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  <div class="also">함께 보도 · The Wall Street Journal, Bloomberg, The Information</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#f7f3ea;--fg:#222222;--ac:#0274b6;--rot:0.45deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Wall Street Journal</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>삼성전자, 미 냉각업체 모덱서스 145억 달러에 인수</h2>
+  <div class="orig">Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push</div>
+  <ol class="sum"><li>삼성전자가 미국 데이터센터 냉각 시스템 업체 모덱서스를 주당 267.35달러, 약 145억 달러에 현금 인수하기로 했다.</li><li>2017년 하만(80억 달러)을 넘는 삼성 사상 최대 규모 인수로, 지난해 인수한 플랙트그룹과 함께 AI 데이터센터 인프라를 키운다.</li><li>AI 서버 발열이 핵심 병목으로 떠오른 가운데, 높은 인수가에 대한 투자자 우려도 함께 나온다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXllY3ZYRU9oTjNVVk8xT2dlMWdrYjYxYlpUU2cwSGdwZEZQdnhBWmt0MGlUeGwwcDJJZWd3S2o4QXgzZzFSbU83SnR4X25oZUlUaTVVQmFrYmtvREl0RmhuZFJRZDZoSTNwdWVEeU13RlV2S3FwSXZkMExNRlEyT3BR?oc=5" target="_blank" rel="noopener noreferrer">출처: The Wall Street Journal ↗</a>
+    <span class="date">2026-12-09</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:0.00deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>미국인 52% &quot;AI는 인류에 해롭다&quot;…젠슨 황 비호감 46%</h2>
+  <div class="orig">Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds</div>
+  <ol class="sum"><li>로이터/입소스가 미국 성인 4,136명을 조사한 결과 52%가 &#x27;AI는 인류에 해롭다&#x27;는 데 동의해 2025년 8월(47%)보다 늘었다.</li><li>젠슨 황 엔비디아 CEO에 대해서는 46%가 비호감, 16%가 호감이라고 답했다.</li><li>AI가 미국 경제에 긍정적이라는 응답은 15%에 그쳐, 정치권 규제 논의에 힘을 실을 수 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-10</span>
+  </footer>
+  
+</article></main>
+  <div class="note">
+    출처 매체: Associated Press · Bloomberg · Financial Times · Reuters · The New York Times · The Wall Street Journal · The Washington Post<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>
