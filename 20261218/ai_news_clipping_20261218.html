@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 18일 (금)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 18일 (금)</span>
+    <span>수집 범위: 2026-12-17 06:00 ~ 2026-12-18 06:00 KST (전일 클리핑과 겹치는 사건 제외 · RSS 차단으로 웹 검색 대체 수집)</span>
+    <span>기사 10건 · Tier 1 6건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>오늘의 한 줄: 엔비디아 칩 밀반출 청문회와 언론사 집단소송이 몰리며 AI를 둘러싼 &#x27;책임&#x27; 논쟁이 정치·법정·금융으로 번졌다.</div>
+  <main class="board">
+<article class="clip feat mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:-1.80deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>러트닉, 엔비디아 칩 유출 청문회서 &#x27;책임 공방&#x27;</h2>
+  <div class="orig">Live coverage: Commerce Secretary Lutnick defends Nvidia&#x27;s Jensen Huang in Senate hearing, then says he should be investigated</div>
+  <ol class="sum"><li>러트닉 상무장관이 상원 은행위 청문회에서 엔비디아 칩의 중국 유출 경위를 놓고 집중 추궁을 받았다.</li><li>쟁점은 싱가포르 클라우드 기업 메가스피드로, 그는 전 임원 앨리스 황이 &#x27;곧&#x27; 기소될 것이라고 말했다.</li><li>블랜치 법무장관은 임박한 기소를 모른다고 했고 앤디 김 의원은 사퇴를 요구해, 수출통제 책임 공방이 이어질 전망이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · NBC News, CNBC, CBS News, PBS, Fortune</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:-0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>뉴스위크, OpenAI 상대 언론사 집단소송 제기</h2>
+  <div class="orig">ChatGPT maker OpenAI faces new class-action lawsuit filed by Newsweek</div>
+  <ol class="sum"><li>뉴스위크가 OpenAI를 상대로 맨해튼 연방법원에 신문·잡지 발행사 전체를 대표하는 집단소송을 냈다.</li><li>기사를 무단 복제해 모델을 학습시키고 저작권 정보를 지웠다는 주장으로, 학습된 모델 폐기까지 요구했다.</li><li>OpenAI는 공개 콘텐츠 학습이 합법이라는 입장이며, NYT 등 기존 소송과의 병합 여부가 관전 포인트다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · TheWrap</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:0.00deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>앤트로픽, AI 생물학 가설 공개·1억 달러 지원</h2>
+  <div class="orig">Anthropic reveals trove of biological targets identified by AI</div>
+  <ol class="sum"><li>앤트로픽이 Claude 에이전트가 찾아낸 생물학 가설 수백 건을 &#x27;Claude Conjectures&#x27; 카탈로그로 공개했다.</li><li>공개 유전체 데이터를 약 두 달간 분석한 결과로, 검증할 연구자에게 최대 1억 달러 규모 지원금을 건다.</li><li>Axios는 결과가 동료 검토를 거치지 않아 상당수가 막다른 길일 수 있다고 짚었다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Fortune</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fffdf6;--fg:#1b1b1b;--ac:#c4161c;--rot:-1.35deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Information</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>中 빅테크, 삼성·SK하이닉스 메모리 계약 축소 추진</h2>
+  <div class="orig">Alibaba, ByteDance and Tencent seek to cut memory chip commitments with Samsung, SK Hynix</div>
+  <ol class="sum"><li>디 인포메이션에 따르면 알리바바·바이트댄스·텐센트가 삼성·SK하이닉스와 맺은 다년 메모리 구매 약정 축소를 요구하고 있다.</li><li>미국의 AI 칩 수출 제한으로 AI 서버 구축이 막히면서 메모리 수요도 줄어든 것이 배경으로 거론된다.</li><li>일부는 가격 인하도 요구 중이나 양측 모두 공식 확인은 없어, 한국 메모리 업황 영향은 지켜봐야 한다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://seekingalpha.com/news/4683851-chinese-ai-companies-seek-to-cut-memory-chip-orders-from-samsung-sk-hynix-report" target="_blank" rel="noopener noreferrer">출처: The Information ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Seeking Alpha</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Micron (SEC 공시)</span>
+    <span class="cat" style="background:#d98a00">반도체</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>마이크론, 분기 매출 636억 달러로 사상 최대</h2>
+  <div class="orig">Micron Technology, Inc. Reports Results for the First Quarter of Fiscal 2027</div>
+  <ol class="sum"><li>마이크론이 2027 회계연도 1분기 매출 636억 1,000만 달러를 발표했다. 1년 전엔 136억 4,000만 달러였다.</li><li>매출과 주당순이익 모두 가이던스 상단을 넘었고, 360억 달러 규모 자사주 매입 한도 증액도 승인했다.</li><li>회사는 2분기에도 사상 최대 실적을 예상했으며, 시장의 &#x27;메모리 정점론&#x27;을 반박하는 근거가 될지 주목된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm" target="_blank" rel="noopener noreferrer">출처: Micron (SEC 공시) ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.80deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">CNBC</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>MS·아마존, 백악관 AI 안전 협약 합류</h2>
+  <div class="orig">Microsoft and Amazon join Trump&#x27;s voluntary AI safety pact</div>
+  <ol class="sum"><li>트럼프 대통령이 마이크로소프트와 아마존의 &#x27;백악관 초지능 협약&#x27; 서명을 허용했고 두 회사가 합류했다.</li><li>9월 6개사가 서명한 이 협약은 내부 안전팀·외부 감사·이사회 감독을 담았지만 법적 구속력은 없다.</li><li>기업이 안전 기준을 스스로 정하게 된다는 비판이 있으며, 두 회사의 이행 일정은 밝혀지지 않았다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html" target="_blank" rel="noopener noreferrer">출처: CNBC ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · The Seattle Times</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fffdf6;--fg:#1b1b1b;--ac:#c4161c;--rot:1.35deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Information</span>
+    <span class="cat" style="background:#2f6fde">기업</span>
+  </header>
+  <h2>OpenAI 첫 하드웨어, 내년 3~4월로 연기</h2>
+  <div class="orig">OpenAI&#x27;s first hardware device slips to March or April</div>
+  <ol class="sum"><li>디 인포메이션에 따르면 OpenAI의 첫 기기인 300달러 이상 AI 스피커 출시가 2월에서 3~4월 이후로 밀렸다.</li><li>공급망 문제가 원인으로 거론되며, 올트먼과 브록먼은 하드웨어팀에 출시를 서두르라고 압박하고 있다.</li><li>기업 고객용 기능도 요구된 것으로 알려져, 소비자 기기 전략이 어떻게 바뀔지가 관전 포인트다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/" target="_blank" rel="noopener noreferrer">출처: The Information ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · 9to5Mac, Tom&#x27;s Guide</div>
+</article>
+<article class="clip wide mast-serif" style="--bg:#f7f3ea;--fg:#222222;--ac:#0274b6;--rot:-0.90deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Wall Street Journal</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>AI 안면인식 오인으로 美 16명 이상 부당 체포</h2>
+  <div class="orig">At least 16 Americans wrongfully arrested after faulty AI facial-recognition matches</div>
+  <ol class="sum"><li>WSJ는 형사사법 단체 집계를 인용해 AI 안면인식 오매칭으로 최소 16명의 미국인이 부당 체포됐다고 보도했다.</li><li>플로리다에선 93% 일치 판정만으로 체포된 남성이 사건 당시 300마일 넘게 떨어져 있었다고 주장하며 소송 중이다.</li><li>경찰이 사용 사실을 공개하지 않는 경우가 많아 실제 피해는 더 클 수 있어 수사 AI 규제 논의가 커질 전망이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://aiweekly.co/alerts/wsj-16-americans-wrongly-arrested-after-faulty-ai-face-matches" target="_blank" rel="noopener noreferrer">출처: The Wall Street Journal ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.45deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Decrypt</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>美 대형 은행들, AI 에이전트 거래 책임 고객에 전가</h2>
+  <div class="orig">Citi says customers are responsible when AI banking agents go rogue — even after a hack</div>
+  <ol class="sum"><li>씨티은행이 고객이 접근을 허용한 외부 AI 에이전트의 거래는 해킹을 당해도 고객 책임이라고 약관을 바꿨다.</li><li>PNC는 에이전트에 비밀번호 제공을 금지하는 약관을 12월 19일 시행하고, JP모건은 승인 API로만 접근을 허용한다.</li><li>AI 에이전트 금융거래의 책임을 다툴 법적 기준이 아직 없어, 소비자 보호 공백 논란이 예상된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://decrypt.co/383677/citi-customers-responsible-ai-banking-agents-rogue-hack" target="_blank" rel="noopener noreferrer">출처: Decrypt ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · The Verge</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Quartz</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>앤트로픽 공동창업자 &quot;2027년은 10배 강도&quot;</h2>
+  <div class="orig">Anthropic cofounder Jack Clark says 2027 will feel 10 times harder</div>
+  <ol class="sum"><li>잭 클라크 앤트로픽 공동창업자가 스카이뉴스에 &quot;내년은 올해의 10배처럼 느껴질 것&quot;이라며 연말에 쉬라고 말했다.</li><li>그는 AI가 코딩에 미친 영향을 과학·로봇 분야에서도 낼 조짐이 보인다고 근거를 들었다.</li><li>새 능력과 함께 대응할 위험도 커진다는 경고로, 업계 내부의 속도 전망을 보여준다는 평가다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726" target="_blank" rel="noopener noreferrer">출처: Quartz ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Sky News, Fortune</div>
+</article></main>
+  <div class="note">
+    출처 매체: Axios · CNBC · Decrypt · Micron (SEC 공시) · Quartz · The Information · The Wall Street Journal · The Washington Post<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>

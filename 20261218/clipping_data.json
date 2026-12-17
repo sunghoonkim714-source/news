@@ -1,0 +1,159 @@
+{
+  "title": "AI 뉴스 클리핑",
+  "date_label": "2026년 12월 18일 (금)",
+  "window": "2026-12-17 06:00 ~ 2026-12-18 06:00 KST (전일 클리핑과 겹치는 사건 제외 · RSS 차단으로 웹 검색 대체 수집)",
+  "headline_of_day": "오늘의 한 줄: 엔비디아 칩 밀반출 청문회와 언론사 집단소송이 몰리며 AI를 둘러싼 '책임' 논쟁이 정치·법정·금융으로 번졌다.",
+  "articles": [
+    {
+      "title": "러트닉, 엔비디아 칩 유출 청문회서 '책임 공방'",
+      "original_title": "Live coverage: Commerce Secretary Lutnick defends Nvidia's Jensen Huang in Senate hearing, then says he should be investigated",
+      "summary": [
+        "러트닉 상무장관이 상원 은행위 청문회에서 엔비디아 칩의 중국 유출 경위를 놓고 집중 추궁을 받았다.",
+        "쟁점은 싱가포르 클라우드 기업 메가스피드로, 그는 전 임원 앨리스 황이 '곧' 기소될 것이라고 말했다.",
+        "블랜치 법무장관은 임박한 기소를 모른다고 했고 앤디 김 의원은 사퇴를 요구해, 수출통제 책임 공방이 이어질 전망이다."
+      ],
+      "source": "The Washington Post",
+      "tier": 1,
+      "url": "https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/",
+      "published": "2026-12-17",
+      "category": "반도체",
+      "also_reported": ["NBC News", "CNBC", "CBS News", "PBS", "Fortune"],
+      "featured": true
+    },
+    {
+      "title": "뉴스위크, OpenAI 상대 언론사 집단소송 제기",
+      "original_title": "ChatGPT maker OpenAI faces new class-action lawsuit filed by Newsweek",
+      "summary": [
+        "뉴스위크가 OpenAI를 상대로 맨해튼 연방법원에 신문·잡지 발행사 전체를 대표하는 집단소송을 냈다.",
+        "기사를 무단 복제해 모델을 학습시키고 저작권 정보를 지웠다는 주장으로, 학습된 모델 폐기까지 요구했다.",
+        "OpenAI는 공개 콘텐츠 학습이 합법이라는 입장이며, NYT 등 기존 소송과의 병합 여부가 관전 포인트다."
+      ],
+      "source": "The Washington Post",
+      "tier": 1,
+      "url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/",
+      "published": "2026-12-17",
+      "category": "사회",
+      "also_reported": ["TheWrap"]
+    },
+    {
+      "title": "앤트로픽, AI 생물학 가설 공개·1억 달러 지원",
+      "original_title": "Anthropic reveals trove of biological targets identified by AI",
+      "summary": [
+        "앤트로픽이 Claude 에이전트가 찾아낸 생물학 가설 수백 건을 'Claude Conjectures' 카탈로그로 공개했다.",
+        "공개 유전체 데이터를 약 두 달간 분석한 결과로, 검증할 연구자에게 최대 1억 달러 규모 지원금을 건다.",
+        "Axios는 결과가 동료 검토를 거치지 않아 상당수가 막다른 길일 수 있다고 짚었다."
+      ],
+      "source": "Axios",
+      "tier": 1,
+      "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+      "published": "2026-12-17",
+      "category": "기술",
+      "also_reported": ["Fortune"]
+    },
+    {
+      "title": "中 빅테크, 삼성·SK하이닉스 메모리 계약 축소 추진",
+      "original_title": "Alibaba, ByteDance and Tencent seek to cut memory chip commitments with Samsung, SK Hynix",
+      "summary": [
+        "디 인포메이션에 따르면 알리바바·바이트댄스·텐센트가 삼성·SK하이닉스와 맺은 다년 메모리 구매 약정 축소를 요구하고 있다.",
+        "미국의 AI 칩 수출 제한으로 AI 서버 구축이 막히면서 메모리 수요도 줄어든 것이 배경으로 거론된다.",
+        "일부는 가격 인하도 요구 중이나 양측 모두 공식 확인은 없어, 한국 메모리 업황 영향은 지켜봐야 한다."
+      ],
+      "source": "The Information",
+      "tier": 1,
+      "url": "https://seekingalpha.com/news/4683851-chinese-ai-companies-seek-to-cut-memory-chip-orders-from-samsung-sk-hynix-report",
+      "published": "2026-12-17",
+      "category": "반도체",
+      "also_reported": ["Seeking Alpha"]
+    },
+    {
+      "title": "마이크론, 분기 매출 636억 달러로 사상 최대",
+      "original_title": "Micron Technology, Inc. Reports Results for the First Quarter of Fiscal 2027",
+      "summary": [
+        "마이크론이 2027 회계연도 1분기 매출 636억 1,000만 달러를 발표했다. 1년 전엔 136억 4,000만 달러였다.",
+        "매출과 주당순이익 모두 가이던스 상단을 넘었고, 360억 달러 규모 자사주 매입 한도 증액도 승인했다.",
+        "회사는 2분기에도 사상 최대 실적을 예상했으며, 시장의 '메모리 정점론'을 반박하는 근거가 될지 주목된다."
+      ],
+      "source": "Micron (SEC 공시)",
+      "tier": 2,
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "published": "2026-12-17",
+      "category": "반도체",
+      "also_reported": []
+    },
+    {
+      "title": "MS·아마존, 백악관 AI 안전 협약 합류",
+      "original_title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "summary": [
+        "트럼프 대통령이 마이크로소프트와 아마존의 '백악관 초지능 협약' 서명을 허용했고 두 회사가 합류했다.",
+        "9월 6개사가 서명한 이 협약은 내부 안전팀·외부 감사·이사회 감독을 담았지만 법적 구속력은 없다.",
+        "기업이 안전 기준을 스스로 정하게 된다는 비판이 있으며, 두 회사의 이행 일정은 밝혀지지 않았다."
+      ],
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "published": "2026-12-17",
+      "category": "정책",
+      "also_reported": ["The Seattle Times"]
+    },
+    {
+      "title": "OpenAI 첫 하드웨어, 내년 3~4월로 연기",
+      "original_title": "OpenAI's first hardware device slips to March or April",
+      "summary": [
+        "디 인포메이션에 따르면 OpenAI의 첫 기기인 300달러 이상 AI 스피커 출시가 2월에서 3~4월 이후로 밀렸다.",
+        "공급망 문제가 원인으로 거론되며, 올트먼과 브록먼은 하드웨어팀에 출시를 서두르라고 압박하고 있다.",
+        "기업 고객용 기능도 요구된 것으로 알려져, 소비자 기기 전략이 어떻게 바뀔지가 관전 포인트다."
+      ],
+      "source": "The Information",
+      "tier": 1,
+      "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
+      "published": "2026-12-17",
+      "category": "기업",
+      "also_reported": ["9to5Mac", "Tom's Guide"]
+    },
+    {
+      "title": "AI 안면인식 오인으로 美 16명 이상 부당 체포",
+      "original_title": "At least 16 Americans wrongfully arrested after faulty AI facial-recognition matches",
+      "summary": [
+        "WSJ는 형사사법 단체 집계를 인용해 AI 안면인식 오매칭으로 최소 16명의 미국인이 부당 체포됐다고 보도했다.",
+        "플로리다에선 93% 일치 판정만으로 체포된 남성이 사건 당시 300마일 넘게 떨어져 있었다고 주장하며 소송 중이다.",
+        "경찰이 사용 사실을 공개하지 않는 경우가 많아 실제 피해는 더 클 수 있어 수사 AI 규제 논의가 커질 전망이다."
+      ],
+      "source": "The Wall Street Journal",
+      "tier": 1,
+      "url": "https://aiweekly.co/alerts/wsj-16-americans-wrongly-arrested-after-faulty-ai-face-matches",
+      "published": "2026-12-17",
+      "category": "사회",
+      "also_reported": []
+    },
+    {
+      "title": "美 대형 은행들, AI 에이전트 거래 책임 고객에 전가",
+      "original_title": "Citi says customers are responsible when AI banking agents go rogue — even after a hack",
+      "summary": [
+        "씨티은행이 고객이 접근을 허용한 외부 AI 에이전트의 거래는 해킹을 당해도 고객 책임이라고 약관을 바꿨다.",
+        "PNC는 에이전트에 비밀번호 제공을 금지하는 약관을 12월 19일 시행하고, JP모건은 승인 API로만 접근을 허용한다.",
+        "AI 에이전트 금융거래의 책임을 다툴 법적 기준이 아직 없어, 소비자 보호 공백 논란이 예상된다."
+      ],
+      "source": "Decrypt",
+      "tier": 2,
+      "url": "https://decrypt.co/383677/citi-customers-responsible-ai-banking-agents-rogue-hack",
+      "published": "2026-12-17",
+      "category": "투자",
+      "also_reported": ["The Verge"]
+    },
+    {
+      "title": "앤트로픽 공동창업자 \"2027년은 10배 강도\"",
+      "original_title": "Anthropic cofounder Jack Clark says 2027 will feel 10 times harder",
+      "summary": [
+        "잭 클라크 앤트로픽 공동창업자가 스카이뉴스에 \"내년은 올해의 10배처럼 느껴질 것\"이라며 연말에 쉬라고 말했다.",
+        "그는 AI가 코딩에 미친 영향을 과학·로봇 분야에서도 낼 조짐이 보인다고 근거를 들었다.",
+        "새 능력과 함께 대응할 위험도 커진다는 경고로, 업계 내부의 속도 전망을 보여준다는 평가다."
+      ],
+      "source": "Quartz",
+      "tier": 2,
+      "url": "https://qz.com/anthropic-jack-clark-2027-harder-rest-holidays-121726",
+      "published": "2026-12-17",
+      "category": "기업",
+      "also_reported": ["Sky News", "Fortune"]
+    }
+  ]
+}
