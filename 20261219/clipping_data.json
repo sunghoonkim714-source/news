@@ -1,0 +1,159 @@
+{
+  "title": "AI 뉴스 클리핑",
+  "date_label": "2026년 12월 19일 (토)",
+  "window": "2026-12-17 16:00 ~ 2026-12-19 06:00 KST (직전 클리핑 이후 · RSS 차단으로 웹검색 수집)",
+  "headline_of_day": "엔비디아 칩의 중국 유출 청문회와 마이크론 실적이 AI 반도체 시장을 흔든 사이, 중국은 화웨이 증산과 메모리 계약 축소로 판을 다시 짜고 있다.",
+  "articles": [
+    {
+      "title": "러트닉 상무장관, 엔비디아 칩 中 유출 청문회",
+      "original_title": "Commerce Secretary Lutnick defends Nvidia’s Jensen Huang in Senate hearing, then says he should be investigated",
+      "summary": [
+        "러트닉 상무장관이 12월 17일 상원 은행위원회에서 엔비디아 AI 칩의 중국 유입 경위를 두고 3시간 넘게 증언했다.",
+        "AP에 따르면 그는 싱가포르 업체 메가스피드의 칩 구매를 막는 것은 자기 일이 아니었다고 주장했고, 여야 모두 그를 압박했다.",
+        "젠슨 황 CEO가 밀수를 알았는지 묻자 '그렇지 않다고 본다'고 답했으며, SEC·법무부 등의 조사가 이어지고 있다."
+      ],
+      "source": "The Washington Post",
+      "tier": 1,
+      "url": "https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/",
+      "published": "2026-12-17",
+      "category": "정책",
+      "also_reported": ["Associated Press", "Reuters", "CNBC", "PBS"],
+      "featured": true
+    },
+    {
+      "title": "엔비디아 12% 급등 뒤 마이크론 전망에 반락",
+      "original_title": "Trading Day: Nvidia supercharges Wall Street surge",
+      "summary": [
+        "엔비디아 주가가 12월 17일 약 12% 올라 나스닥 반등을 이끌었다고 로이터는 전했다.",
+        "Anthropic의 약 170억 달러 칩 구매 금융 협상 보도가 주된 재료였고, 같은 날 마감 후 마이크론이 매출 636억 달러로 예상을 웃돌았다.",
+        "그러나 다음 분기 매출 전망(약 680억 달러)이 기대에 못 미쳐 마이크론과 AI 반도체주가 18일 장 초반 일제히 밀렸다."
+      ],
+      "source": "Reuters",
+      "tier": 1,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html",
+      "published": "2026-12-17",
+      "category": "투자",
+      "also_reported": ["Bloomberg", "CNBC"]
+    },
+    {
+      "title": "화웨이, 내년 AI 칩 200만 개로 '두 배' 목표",
+      "original_title": "Exclusive: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "summary": [
+        "로이터 단독에 따르면 화웨이가 2027년 AI 칩 출하를 200만 개 이상으로 늘리겠다는 계획을 공급망에 제시했다.",
+        "화웨이는 올해 어센드 칩 출하가 100만 개를 넘었다고 밝혔고, 엔비디아의 대중국 수출 허용 칩 출하 중단으로 기회가 커졌다.",
+        "다만 고대역폭메모리(HBM) 부족이 최대 걸림돌로, 일부 고객에 HBM을 직접 조달하라고 요청한 것으로 전해졌다."
+      ],
+      "source": "Reuters",
+      "tier": 1,
+      "url": "https://live.euronext.com/en/financial-news/exclusive-huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal",
+      "published": "2026-12-18",
+      "category": "반도체",
+      "also_reported": ["SCMP", "TASS"]
+    },
+    {
+      "title": "中 빅테크, 삼성·SK하이닉스 메모리 계약 축소 추진",
+      "original_title": "Alibaba, ByteDance and Tencent push to shrink long-term memory chip contracts with Samsung and SK Hynix",
+      "summary": [
+        "디 인포메이션은 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스와 맺은 다년 메모리 계약 물량 축소와 가격 인하를 요구한다고 보도했다.",
+        "미국의 AI 칩 수출 제한으로 서버용 칩 확보가 줄면서 메모리 수요도 함께 줄어든 것이 배경으로 꼽혔다.",
+        "SK하이닉스는 14개 주요 고객과 2027~28년 생산능력 절반 이상을 계약했다고 밝힌 바 있어, 1월 실적 발표에서 계약 상황이 주목된다."
+      ],
+      "source": "The Information",
+      "tier": 1,
+      "url": "https://x.com/theinformation/status/2133587860359888955",
+      "published": "2026-12-18",
+      "category": "반도체",
+      "also_reported": ["이데일리"]
+    },
+    {
+      "title": "WSJ \"AI 얼굴인식 오인으로 최소 16명 부당 체포\"",
+      "original_title": "At least 16 Americans wrongly arrested after faulty AI facial-recognition matches (WSJ)",
+      "summary": [
+        "월스트리트저널은 경찰의 AI 얼굴인식 오매칭으로 미국에서 최소 16명이 잘못 체포됐다고 형사사법 단체들을 인용해 보도했다.",
+        "사례 중 약 절반은 오인된 사진을 섞은 용의자 대조 절차와 관련됐고, 경찰이 독립적 증거 없이 체포한 공통점이 있었다.",
+        "경찰이 기술 사용을 늘 공개하지는 않아 실제 피해 규모는 더 클 수 있다는 지적이 나온다."
+      ],
+      "source": "The Wall Street Journal",
+      "tier": 1,
+      "url": "https://www.ajupress.com/view/20261218084053944",
+      "published": "2026-12-17",
+      "category": "사회",
+      "also_reported": []
+    },
+    {
+      "title": "시그널 대표 \"AI 에이전트가 암호 메신저 위협\"",
+      "original_title": "Signal’s Meredith Whittaker on Decoder: AI agents could end private messaging",
+      "summary": [
+        "메러디스 휘태커 시그널 대표는 더 버지 'Decoder'에서 OS에 내장된 AI 에이전트가 1~2년 안에 시그널의 실질적 프라이버시를 무너뜨릴 수 있다고 경고했다.",
+        "에이전트가 메시지를 앱 밖으로 꺼내면 종단간 암호화의 보호를 받지 못하며, 시그널은 이미 화면 캡처를 차단했다고 설명했다.",
+        "그는 개발자가 AI 접근을 막을 수 있는 확실한 옵트아웃 기능을 애플·구글 등 OS 업체에 요구했다."
+      ],
+      "source": "The Verge",
+      "tier": 1,
+      "url": "https://www.sofx.com/signal-president-warns-ai-agents-could-threaten-encrypted-messaging-within-two-years/",
+      "published": "2026-12-17",
+      "category": "사회",
+      "also_reported": []
+    },
+    {
+      "title": "뉴스위크, OpenAI 상대 첫 언론사 집단소송",
+      "original_title": "Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry",
+      "summary": [
+        "뉴스위크가 12월 17일 맨해튼 연방법원에 OpenAI가 자사 기사 수만 건을 무단으로 학습에 썼다며 집단소송을 냈다.",
+        "작품당 최대 15만 달러 배상과 함께 해당 저작물로 학습한 모델·데이터셋 폐기를 요구했고, 라이선스 계약사는 원고 집단에서 제외된다.",
+        "OpenAI는 공개 콘텐츠 학습이 공정이용이라는 입장이며, 하루 전 지역 언론사들의 별도 소송까지 겹쳐 압박이 커졌다."
+      ],
+      "source": "Dataconomy",
+      "tier": 2,
+      "url": "https://dataconomy.com/2026/12/18/newsweek-files-first-publisher-class-action-against-openai/",
+      "published": "2026-12-17",
+      "category": "정책",
+      "also_reported": []
+    },
+    {
+      "title": "Anthropic, AI 생물학 가설 검증에 1억 달러",
+      "original_title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+      "summary": [
+        "Anthropic이 Claude가 찾아낸 생물학 가설 270개를 공개하는 'Claude Conjectures'와 최대 1억 달러 연구비를 발표했다.",
+        "과제당 현금 12만 달러와 Claude 크레딧 10만 달러를 주며, 자체 실험에서 새 DNA 절단 효소군 등 4개 가설이 초기 지지를 얻었다고 밝혔다.",
+        "회사 스스로 일부 가설은 틀렸거나 이미 알려진 것일 수 있다고 인정해, 외부 실험 검증 결과가 관건이다."
+      ],
+      "source": "Engadget",
+      "tier": 2,
+      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+      "published": "2026-12-17",
+      "category": "기술",
+      "also_reported": ["Anthropic 공식 발표"]
+    },
+    {
+      "title": "OpenAI 첫 공익 보고서 \"주간 이용자 12억 명\"",
+      "original_title": "OpenAI publishes its first Public Benefit Impact Report",
+      "summary": [
+        "OpenAI가 첫 '공익 영향 보고서'에서 2026년 10월 기준 주간 이용자가 12억 명을 넘었다고 밝혔다.",
+        "이용자의 90% 이상이 무료 요금제, 약 90%가 미국 밖에 있으며, 매주 3억 명 이상이 건강 관련 질문을 한다고 했다.",
+        "매출·유료 구독자 수는 공개하지 않았고 수치는 외부 감사 없는 자체 집계여서 해석에 주의가 필요하다."
+      ],
+      "source": "Crypto Briefing",
+      "tier": 2,
+      "url": "https://cryptobriefing.com/openai-first-public-benefit-impact-report/",
+      "published": "2026-12-17",
+      "category": "기업",
+      "also_reported": []
+    },
+    {
+      "title": "월가, AI 데이터센터 대출에 깐깐해졌다",
+      "original_title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "summary": [
+        "CNBC는 대출기관들이 AI 데이터센터 투자 자금 공급에 선별적으로 바뀌면서 일부 기업이 거래를 미루거나 조달액을 줄이고 있다고 보도했다.",
+        "네오클라우드 엔스케일은 AI주 급락 속에 IPO를 연기했고, 오라클은 약 1,100억 달러의 선행 투자를 고객 선급금 등으로 돌리겠다고 공시했다.",
+        "FT가 보도한 엔비디아의 아마존 대상 364일 외상 조건까지 맞물려, AI 인프라 금융 구조에 대한 경계가 커지고 있다."
+      ],
+      "source": "CNBC",
+      "tier": 2,
+      "url": "https://cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "published": "2026-12-17",
+      "category": "투자",
+      "also_reported": []
+    }
+  ]
+}

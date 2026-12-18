@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 19일 (토)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 19일 (토)</span>
+    <span>수집 범위: 2026-12-17 16:00 ~ 2026-12-19 06:00 KST (직전 클리핑 이후 · RSS 차단으로 웹검색 수집)</span>
+    <span>기사 10건 · Tier 1 6건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>엔비디아 칩의 중국 유출 청문회와 마이크론 실적이 AI 반도체 시장을 흔든 사이, 중국은 화웨이 증산과 메모리 계약 축소로 판을 다시 짜고 있다.</div>
+  <main class="board">
+<article class="clip feat mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:-0.45deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>러트닉 상무장관, 엔비디아 칩 中 유출 청문회</h2>
+  <div class="orig">Commerce Secretary Lutnick defends Nvidia’s Jensen Huang in Senate hearing, then says he should be investigated</div>
+  <ol class="sum"><li>러트닉 상무장관이 12월 17일 상원 은행위원회에서 엔비디아 AI 칩의 중국 유입 경위를 두고 3시간 넘게 증언했다.</li><li>AP에 따르면 그는 싱가포르 업체 메가스피드의 칩 구매를 막는 것은 자기 일이 아니었다고 주장했고, 여야 모두 그를 압박했다.</li><li>젠슨 황 CEO가 밀수를 알았는지 묻자 &#x27;그렇지 않다고 본다&#x27;고 답했으며, SEC·법무부 등의 조사가 이어지고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Associated Press, Reuters, CNBC, PBS</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:-0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>엔비디아 12% 급등 뒤 마이크론 전망에 반락</h2>
+  <div class="orig">Trading Day: Nvidia supercharges Wall Street surge</div>
+  <ol class="sum"><li>엔비디아 주가가 12월 17일 약 12% 올라 나스닥 반등을 이끌었다고 로이터는 전했다.</li><li>Anthropic의 약 170억 달러 칩 구매 금융 협상 보도가 주된 재료였고, 같은 날 마감 후 마이크론이 매출 636억 달러로 예상을 웃돌았다.</li><li>그러나 다음 분기 매출 전망(약 680억 달러)이 기대에 못 미쳐 마이크론과 AI 반도체주가 18일 장 초반 일제히 밀렸다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://finance.yahoo.com/markets/stocks/articles/trading-day-nvidia-supercharges-wall-220137723.html" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg, CNBC</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:0.00deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>화웨이, 내년 AI 칩 200만 개로 &#x27;두 배&#x27; 목표</h2>
+  <div class="orig">Exclusive: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say</div>
+  <ol class="sum"><li>로이터 단독에 따르면 화웨이가 2027년 AI 칩 출하를 200만 개 이상으로 늘리겠다는 계획을 공급망에 제시했다.</li><li>화웨이는 올해 어센드 칩 출하가 100만 개를 넘었다고 밝혔고, 엔비디아의 대중국 수출 허용 칩 출하 중단으로 기회가 커졌다.</li><li>다만 고대역폭메모리(HBM) 부족이 최대 걸림돌로, 일부 고객에 HBM을 직접 조달하라고 요청한 것으로 전해졌다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://live.euronext.com/en/financial-news/exclusive-huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · SCMP, TASS</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#fffdf6;--fg:#1b1b1b;--ac:#c4161c;--rot:-1.35deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Information</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>中 빅테크, 삼성·SK하이닉스 메모리 계약 축소 추진</h2>
+  <div class="orig">Alibaba, ByteDance and Tencent push to shrink long-term memory chip contracts with Samsung and SK Hynix</div>
+  <ol class="sum"><li>디 인포메이션은 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스와 맺은 다년 메모리 계약 물량 축소와 가격 인하를 요구한다고 보도했다.</li><li>미국의 AI 칩 수출 제한으로 서버용 칩 확보가 줄면서 메모리 수요도 함께 줄어든 것이 배경으로 꼽혔다.</li><li>SK하이닉스는 14개 주요 고객과 2027~28년 생산능력 절반 이상을 계약했다고 밝힌 바 있어, 1월 실적 발표에서 계약 상황이 주목된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://x.com/theinformation/status/2133587860359888955" target="_blank" rel="noopener noreferrer">출처: The Information ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · 이데일리</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#f7f3ea;--fg:#222222;--ac:#0274b6;--rot:-0.45deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Wall Street Journal</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>WSJ &quot;AI 얼굴인식 오인으로 최소 16명 부당 체포&quot;</h2>
+  <div class="orig">At least 16 Americans wrongly arrested after faulty AI facial-recognition matches (WSJ)</div>
+  <ol class="sum"><li>월스트리트저널은 경찰의 AI 얼굴인식 오매칭으로 미국에서 최소 16명이 잘못 체포됐다고 형사사법 단체들을 인용해 보도했다.</li><li>사례 중 약 절반은 오인된 사진을 섞은 용의자 대조 절차와 관련됐고, 경찰이 독립적 증거 없이 체포한 공통점이 있었다.</li><li>경찰이 기술 사용을 늘 공개하지는 않아 실제 피해 규모는 더 클 수 있다는 지적이 나온다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.ajupress.com/view/20261218084053944" target="_blank" rel="noopener noreferrer">출처: The Wall Street Journal ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#1d1b1f;--fg:#f2f2f2;--ac:#5200ff;--rot:-0.90deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Verge</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>시그널 대표 &quot;AI 에이전트가 암호 메신저 위협&quot;</h2>
+  <div class="orig">Signal’s Meredith Whittaker on Decoder: AI agents could end private messaging</div>
+  <ol class="sum"><li>메러디스 휘태커 시그널 대표는 더 버지 &#x27;Decoder&#x27;에서 OS에 내장된 AI 에이전트가 1~2년 안에 시그널의 실질적 프라이버시를 무너뜨릴 수 있다고 경고했다.</li><li>에이전트가 메시지를 앱 밖으로 꺼내면 종단간 암호화의 보호를 받지 못하며, 시그널은 이미 화면 캡처를 차단했다고 설명했다.</li><li>그는 개발자가 AI 접근을 막을 수 있는 확실한 옵트아웃 기능을 애플·구글 등 OS 업체에 요구했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.sofx.com/signal-president-warns-ai-agents-could-threaten-encrypted-messaging-within-two-years/" target="_blank" rel="noopener noreferrer">출처: The Verge ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.45deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Dataconomy</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>뉴스위크, OpenAI 상대 첫 언론사 집단소송</h2>
+  <div class="orig">Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry</div>
+  <ol class="sum"><li>뉴스위크가 12월 17일 맨해튼 연방법원에 OpenAI가 자사 기사 수만 건을 무단으로 학습에 썼다며 집단소송을 냈다.</li><li>작품당 최대 15만 달러 배상과 함께 해당 저작물로 학습한 모델·데이터셋 폐기를 요구했고, 라이선스 계약사는 원고 집단에서 제외된다.</li><li>OpenAI는 공개 콘텐츠 학습이 공정이용이라는 입장이며, 하루 전 지역 언론사들의 별도 소송까지 겹쳐 압박이 커졌다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://dataconomy.com/2026/12/18/newsweek-files-first-publisher-class-action-against-openai/" target="_blank" rel="noopener noreferrer">출처: Dataconomy ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip wide mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.35deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Engadget</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>Anthropic, AI 생물학 가설 검증에 1억 달러</h2>
+  <div class="orig">Anthropic puts up $100 million for scientists to test possible AI biology discoveries</div>
+  <ol class="sum"><li>Anthropic이 Claude가 찾아낸 생물학 가설 270개를 공개하는 &#x27;Claude Conjectures&#x27;와 최대 1억 달러 연구비를 발표했다.</li><li>과제당 현금 12만 달러와 Claude 크레딧 10만 달러를 주며, 자체 실험에서 새 DNA 절단 효소군 등 4개 가설이 초기 지지를 얻었다고 밝혔다.</li><li>회사 스스로 일부 가설은 틀렸거나 이미 알려진 것일 수 있다고 인정해, 외부 실험 검증 결과가 관건이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/" target="_blank" rel="noopener noreferrer">출처: Engadget ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  <div class="also">함께 보도 · Anthropic 공식 발표</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Crypto Briefing</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>OpenAI 첫 공익 보고서 &quot;주간 이용자 12억 명&quot;</h2>
+  <div class="orig">OpenAI publishes its first Public Benefit Impact Report</div>
+  <ol class="sum"><li>OpenAI가 첫 &#x27;공익 영향 보고서&#x27;에서 2026년 10월 기준 주간 이용자가 12억 명을 넘었다고 밝혔다.</li><li>이용자의 90% 이상이 무료 요금제, 약 90%가 미국 밖에 있으며, 매주 3억 명 이상이 건강 관련 질문을 한다고 했다.</li><li>매출·유료 구독자 수는 공개하지 않았고 수치는 외부 감사 없는 자체 집계여서 해석에 주의가 필요하다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://cryptobriefing.com/openai-first-public-benefit-impact-report/" target="_blank" rel="noopener noreferrer">출처: Crypto Briefing ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">CNBC</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>월가, AI 데이터센터 대출에 깐깐해졌다</h2>
+  <div class="orig">Wall Street is growing wary of AI debt. Here’s what it will still finance</div>
+  <ol class="sum"><li>CNBC는 대출기관들이 AI 데이터센터 투자 자금 공급에 선별적으로 바뀌면서 일부 기업이 거래를 미루거나 조달액을 줄이고 있다고 보도했다.</li><li>네오클라우드 엔스케일은 AI주 급락 속에 IPO를 연기했고, 오라클은 약 1,100억 달러의 선행 투자를 고객 선급금 등으로 돌리겠다고 공시했다.</li><li>FT가 보도한 엔비디아의 아마존 대상 364일 외상 조건까지 맞물려, AI 인프라 금융 구조에 대한 경계가 커지고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html" target="_blank" rel="noopener noreferrer">출처: CNBC ↗</a>
+    <span class="date">2026-12-17</span>
+  </footer>
+  
+</article></main>
+  <div class="note">
+    출처 매체: CNBC · Crypto Briefing · Dataconomy · Engadget · Reuters · The Information · The Verge · The Wall Street Journal · The Washington Post<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>
