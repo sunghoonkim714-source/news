@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 20일 (일)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 20일 (일)</span>
+    <span>수집 범위: 2026-12-18 06:00 ~ 2026-12-20 06:00 KST (주말로 기사 부족해 48시간으로 확장 · Google News RSS 차단으로 웹 검색 기반 수집, 티어1 원문 링크 확보가 어려워 Tier 2 비중 높음)</span>
+    <span>기사 10건 · Tier 1 2건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>오늘의 한 줄: Anthropic은 시총 2조 달러를 넘었고, 업계 안팎에선 &#x27;AI 속도 조절&#x27; 요구가 동시에 커졌다</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.80deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Yahoo Finance</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>Anthropic 시총 2조 달러 첫 돌파</h2>
+  <div class="orig">Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100</div>
+  <ol class="sum"><li>Anthropic 주가가 12월 18일 12.8% 오른 155.07달러로 마감하며 시가총액이 처음 2조 달러를 넘었다.</li><li>21일 개장 전 나스닥100 편입을 앞두고 인덱스펀드 매수가 종가에 몰렸고, 거래량은 전날의 4배를 넘었다.</li><li>11월 19일 상장 후 최고치로, 상장을 저울질하는 OpenAI의 몸값 기준점이 될 것이라는 분석이 나온다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-hits-record-gets-125738074.html" target="_blank" rel="noopener noreferrer">출처: Yahoo Finance ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · Benzinga</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.45deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Anthropic (공식 발표)</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>Anthropic, 차기 Opus서 사전학습 연구 차단</h2>
+  <div class="orig">Expanding our safeguards on AI research</div>
+  <ol class="sum"><li>Anthropic이 차기 Opus 모델부터 사전학습 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구 지원을 막겠다고 밝혔다.</li><li>차단된 요청은 이전 Claude 모델로 넘어가며, 차기 대형 사전학습은 보안·정렬 강화를 위해 최소 6주 늦춰졌다.</li><li>AI가 AI 연구를 자동화하는 위험을 상업 모델 단계에서 직접 제한한 이례적 조치로, 연구자들의 반발도 나온다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener noreferrer">출처: Anthropic (공식 발표) ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:0.00deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>OpenAI &quot;연구자들, AI 도구 결정 잘 몰라&quot;</h2>
+  <div class="orig">OpenAI says its researchers often can&#x27;t tell what their AI tools decided, even on key choices</div>
+  <ol class="sum"><li>OpenAI가 연구자 94명을 조사한 결과, Codex가 대신 수행한 실험에서 무엇을 결정했는지 자주 파악하지 못했다고 밝혔다.</li><li>조사는 540개 객관식 문항으로 이뤄졌고, 연구자들이 가장 중요하다고 꼽은 선택에서도 파악이 어려웠다고 로이터는 전했다.</li><li>AI 에이전트에 연구를 맡길수록 인간의 감독이 약해질 수 있다는 점을 개발사 스스로 수치로 인정한 셈이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.investing.com/news/economy-news/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices-5095643" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Crypto Briefing (WSJ 보도 인용)</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>OpenAI 안전팀, 다시 마크 첸 직할로</h2>
+  <div class="orig">OpenAI research chief Mark Chen retakes oversight of safety teams, WSJ reports</div>
+  <ol class="sum"><li>WSJ 보도에 따르면 OpenAI 안전팀이 마크 첸 최고연구책임자 직속으로 돌아가 7월 조직개편이 뒤집혔다.</li><li>안전 책임자 사치 제인이 첸에게 보고하고, 미아 글레이즈는 정렬·사후학습 조직만 맡는다.</li><li>외부 안전 평가 방식을 둘러싼 내부 갈등이 배경으로 거론되며, 감독의 독립성 논란도 함께 제기된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/" target="_blank" rel="noopener noreferrer">출처: Crypto Briefing (WSJ 보도 인용) ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · The Wall Street Journal</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#111111;--fg:#f5f5f5;--ac:#ff7a00;--rot:0.00deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Bloomberg</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>FAA AI 항로 도구에 내부고발</h2>
+  <div class="orig">Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety</div>
+  <ol class="sum"><li>FAA 교통관리 전문가 마이클 레전트가 AI 항로 추천 도구 SMART가 관제사를 혼란에 빠뜨린다며 의회에 고발 서한을 냈다.</li><li>블룸버그는 SMART가 기상 경보를 위반한 항로를 추천한 사례 등이 담겼다고 전했으며, 도구는 8억7,500만 달러 계약으로 도입됐다.</li><li>더피 교통장관은 최종 판단은 사람이 한다고 반박해, 공공 안전 분야 AI 도입 속도를 둘러싼 논쟁이 커질 전망이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety" target="_blank" rel="noopener noreferrer">출처: Bloomberg ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · NPR, CBS News, TechCrunch</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#111111;--fg:#f5f5f5;--ac:#ff7a00;--rot:1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">GuruFocus (Bloomberg 보도 인용)</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>아마존, 비스트라 원전에 SMR 12기 추진</h2>
+  <div class="orig">Amazon Plans to Invest in Vistra&#x27;s Pennsylvania Nuclear Project</div>
+  <ol class="sum"><li>블룸버그가 입수한 문서에 따르면 아마존이 펜실베이니아 비버밸리 원전에 X-energy 소형모듈원전 12기(최대 960MW) 건설을 지원할 계획이다.</li><li>기존 원자로 2기(약 1.8GW) 전력에 대한 20년 구매계약도 추진 중이며, 아직 공식 서명된 계약은 공개되지 않았다.</li><li>AI 데이터센터 전력 확보 경쟁이 원전 신규 건설로 번지고 있음을 보여준다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.gurufocus.com/news/9265087/amazon-amzn-plans-small-reactors-at-vistra-nuclear-plant" target="_blank" rel="noopener noreferrer">출처: GuruFocus (Bloomberg 보도 인용) ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Week</span>
+    <span class="cat" style="background:#c2407e">사회</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>딥마인드 해석가능성 리더 사임 &quot;AI 너무 빨라&quot;</h2>
+  <div class="orig">&#x27;AI is going too fast&#x27;: Neel Nanda, second high-profile Google researcher quits over AI safety concerns</div>
+  <ol class="sum"><li>구글 딥마인드 기계적 해석가능성 팀을 이끈 닐 난다가 사임하고 AI 평가 비영리기관 METR로 옮긴다.</li><li>그는 가디언 기고에서 AI 안전 연구가 제때 따라잡지 못하고 있다며 정부가 개발 속도를 늦춰야 한다고 주장했다.</li><li>구글은 논평을 거부했으며, 최근 구글에서 안전 문제로 공개 사임한 두 번째 고위 연구자라고 매체들은 전했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.theweek.in/news/sci-tech/2026/12/19/ai-is-going-too-fast-neel-nanda-second-high-profile-google-researcher-quits-over-ai-safety-concerns.html" target="_blank" rel="noopener noreferrer">출처: The Week ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  <div class="also">함께 보도 · The Guardian (기고)</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">VentureBeat</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>구글, 더 빠르고 싼 &#x27;제미나이 헬륨&#x27; 출시</h2>
+  <div class="orig">Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50</div>
+  <ol class="sum"><li>구글이 한 달 전 내놓은 하이드로젠을 대체하는 주력 모델 &#x27;제미나이 헬륨&#x27;을 전 세계에 배포했다.</li><li>구글은 하이드로젠 최고 성능과 같은 점수를 출력 토큰 40% 이상 적게 쓰며 내고, 코딩 비용은 20~30% 줄인다고 밝혔다.</li><li>가격은 100만 토큰당 입력 1.5달러·출력 7.5달러로 유지돼, AI 경쟁 축이 성능에서 효율·가격으로 옮겨가고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second" target="_blank" rel="noopener noreferrer">출처: VentureBeat ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · 9to5Google, Android Authority</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">TechCrunch</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>ChatGPT, 실시간 양방향 영상 대화 지원</h2>
+  <div class="orig">OpenAI adds live video chat to ChatGPT</div>
+  <ol class="sum"><li>OpenAI가 듣고 말하면서 카메라·화면을 동시에 보는 풀듀플렉스 영상 모델 GPT-Live-1.2를 ChatGPT에 적용했다.</li><li>영상·화면 공유는 iOS·안드로이드의 유료 요금제에 제공되고, 무료 이용자는 영상이 빠진 경량판을 쓴다.</li><li>API로도 공개돼 실시간 영상 AI 비서 경쟁이 본격화될 전망이며, 성능 수치는 OpenAI 자체 측정치다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener noreferrer">출처: TechCrunch ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · Android Authority</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Meta AI (공식 발표)</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>메타, 30B 오픈웨이트 &#x27;Muse Glimmer 1.5&#x27; 공개</h2>
+  <div class="orig">Muse Glimmer 1.5 - Meta AI</div>
+  <ol class="sum"><li>메타가 아파치 2.0 라이선스의 300억 파라미터 멀티모달 오픈웨이트 모델 Muse Glimmer 1.5를 공개했다.</li><li>24GB GPU 한 장이나 32GB 맥에서 돌아가도록 설계됐고, Artificial Analysis 지수에서 40B 이하 오픈 모델 중 최고점을 받았다.</li><li>로컬 코딩·에이전트 수요를 겨냥했지만, 메타 스스로 미세조정으로 안전장치가 제거될 수 있다고 밝혔다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" rel="noopener noreferrer">출처: Meta AI (공식 발표) ↗</a>
+    <span class="date">2026-12-18</span>
+  </footer>
+  <div class="also">함께 보도 · Artificial Analysis</div>
+</article></main>
+  <div class="note">
+    출처 매체: Anthropic (공식 발표) · Bloomberg · Crypto Briefing (WSJ 보도 인용) · GuruFocus (Bloomberg 보도 인용) · Meta AI (공식 발표) · Reuters · TechCrunch · The Week · VentureBeat · Yahoo Finance<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>

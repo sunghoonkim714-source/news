@@ -1,0 +1,159 @@
+{
+  "title": "AI 뉴스 클리핑",
+  "date_label": "2026년 12월 20일 (일)",
+  "window": "2026-12-18 06:00 ~ 2026-12-20 06:00 KST (주말로 기사 부족해 48시간으로 확장 · Google News RSS 차단으로 웹 검색 기반 수집, 티어1 원문 링크 확보가 어려워 Tier 2 비중 높음)",
+  "headline_of_day": "오늘의 한 줄: Anthropic은 시총 2조 달러를 넘었고, 업계 안팎에선 'AI 속도 조절' 요구가 동시에 커졌다",
+  "articles": [
+    {
+      "title": "Anthropic 시총 2조 달러 첫 돌파",
+      "original_title": "Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100",
+      "summary": [
+        "Anthropic 주가가 12월 18일 12.8% 오른 155.07달러로 마감하며 시가총액이 처음 2조 달러를 넘었다.",
+        "21일 개장 전 나스닥100 편입을 앞두고 인덱스펀드 매수가 종가에 몰렸고, 거래량은 전날의 4배를 넘었다.",
+        "11월 19일 상장 후 최고치로, 상장을 저울질하는 OpenAI의 몸값 기준점이 될 것이라는 분석이 나온다."
+      ],
+      "source": "Yahoo Finance",
+      "tier": 2,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-hits-record-gets-125738074.html",
+      "published": "2026-12-18",
+      "category": "투자",
+      "also_reported": ["Benzinga"],
+      "featured": true
+    },
+    {
+      "title": "Anthropic, 차기 Opus서 사전학습 연구 차단",
+      "original_title": "Expanding our safeguards on AI research",
+      "summary": [
+        "Anthropic이 차기 Opus 모델부터 사전학습 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구 지원을 막겠다고 밝혔다.",
+        "차단된 요청은 이전 Claude 모델로 넘어가며, 차기 대형 사전학습은 보안·정렬 강화를 위해 최소 6주 늦춰졌다.",
+        "AI가 AI 연구를 자동화하는 위험을 상업 모델 단계에서 직접 제한한 이례적 조치로, 연구자들의 반발도 나온다."
+      ],
+      "source": "Anthropic (공식 발표)",
+      "tier": 2,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-18",
+      "category": "기업",
+      "also_reported": []
+    },
+    {
+      "title": "OpenAI \"연구자들, AI 도구 결정 잘 몰라\"",
+      "original_title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "summary": [
+        "OpenAI가 연구자 94명을 조사한 결과, Codex가 대신 수행한 실험에서 무엇을 결정했는지 자주 파악하지 못했다고 밝혔다.",
+        "조사는 540개 객관식 문항으로 이뤄졌고, 연구자들이 가장 중요하다고 꼽은 선택에서도 파악이 어려웠다고 로이터는 전했다.",
+        "AI 에이전트에 연구를 맡길수록 인간의 감독이 약해질 수 있다는 점을 개발사 스스로 수치로 인정한 셈이다."
+      ],
+      "source": "Reuters",
+      "tier": 1,
+      "url": "https://www.investing.com/news/economy-news/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices-5095643",
+      "published": "2026-12-18",
+      "category": "기술",
+      "also_reported": []
+    },
+    {
+      "title": "OpenAI 안전팀, 다시 마크 첸 직할로",
+      "original_title": "OpenAI research chief Mark Chen retakes oversight of safety teams, WSJ reports",
+      "summary": [
+        "WSJ 보도에 따르면 OpenAI 안전팀이 마크 첸 최고연구책임자 직속으로 돌아가 7월 조직개편이 뒤집혔다.",
+        "안전 책임자 사치 제인이 첸에게 보고하고, 미아 글레이즈는 정렬·사후학습 조직만 맡는다.",
+        "외부 안전 평가 방식을 둘러싼 내부 갈등이 배경으로 거론되며, 감독의 독립성 논란도 함께 제기된다."
+      ],
+      "source": "Crypto Briefing (WSJ 보도 인용)",
+      "tier": 2,
+      "url": "https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/",
+      "published": "2026-12-18",
+      "category": "기업",
+      "also_reported": ["The Wall Street Journal"]
+    },
+    {
+      "title": "FAA AI 항로 도구에 내부고발",
+      "original_title": "Whistleblower Alleges New FAA AI Tool Jeopardizes Flight Safety",
+      "summary": [
+        "FAA 교통관리 전문가 마이클 레전트가 AI 항로 추천 도구 SMART가 관제사를 혼란에 빠뜨린다며 의회에 고발 서한을 냈다.",
+        "블룸버그는 SMART가 기상 경보를 위반한 항로를 추천한 사례 등이 담겼다고 전했으며, 도구는 8억7,500만 달러 계약으로 도입됐다.",
+        "더피 교통장관은 최종 판단은 사람이 한다고 반박해, 공공 안전 분야 AI 도입 속도를 둘러싼 논쟁이 커질 전망이다."
+      ],
+      "source": "Bloomberg",
+      "tier": 1,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+      "published": "2026-12-18",
+      "category": "사회",
+      "also_reported": ["NPR", "CBS News", "TechCrunch"]
+    },
+    {
+      "title": "아마존, 비스트라 원전에 SMR 12기 추진",
+      "original_title": "Amazon Plans to Invest in Vistra's Pennsylvania Nuclear Project",
+      "summary": [
+        "블룸버그가 입수한 문서에 따르면 아마존이 펜실베이니아 비버밸리 원전에 X-energy 소형모듈원전 12기(최대 960MW) 건설을 지원할 계획이다.",
+        "기존 원자로 2기(약 1.8GW) 전력에 대한 20년 구매계약도 추진 중이며, 아직 공식 서명된 계약은 공개되지 않았다.",
+        "AI 데이터센터 전력 확보 경쟁이 원전 신규 건설로 번지고 있음을 보여준다."
+      ],
+      "source": "GuruFocus (Bloomberg 보도 인용)",
+      "tier": 2,
+      "url": "https://www.gurufocus.com/news/9265087/amazon-amzn-plans-small-reactors-at-vistra-nuclear-plant",
+      "published": "2026-12-18",
+      "category": "투자",
+      "also_reported": ["Bloomberg"]
+    },
+    {
+      "title": "딥마인드 해석가능성 리더 사임 \"AI 너무 빨라\"",
+      "original_title": "'AI is going too fast': Neel Nanda, second high-profile Google researcher quits over AI safety concerns",
+      "summary": [
+        "구글 딥마인드 기계적 해석가능성 팀을 이끈 닐 난다가 사임하고 AI 평가 비영리기관 METR로 옮긴다.",
+        "그는 가디언 기고에서 AI 안전 연구가 제때 따라잡지 못하고 있다며 정부가 개발 속도를 늦춰야 한다고 주장했다.",
+        "구글은 논평을 거부했으며, 최근 구글에서 안전 문제로 공개 사임한 두 번째 고위 연구자라고 매체들은 전했다."
+      ],
+      "source": "The Week",
+      "tier": 2,
+      "url": "https://www.theweek.in/news/sci-tech/2026/12/19/ai-is-going-too-fast-neel-nanda-second-high-profile-google-researcher-quits-over-ai-safety-concerns.html",
+      "published": "2026-12-19",
+      "category": "사회",
+      "also_reported": ["The Guardian (기고)"]
+    },
+    {
+      "title": "구글, 더 빠르고 싼 '제미나이 헬륨' 출시",
+      "original_title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50",
+      "summary": [
+        "구글이 한 달 전 내놓은 하이드로젠을 대체하는 주력 모델 '제미나이 헬륨'을 전 세계에 배포했다.",
+        "구글은 하이드로젠 최고 성능과 같은 점수를 출력 토큰 40% 이상 적게 쓰며 내고, 코딩 비용은 20~30% 줄인다고 밝혔다.",
+        "가격은 100만 토큰당 입력 1.5달러·출력 7.5달러로 유지돼, AI 경쟁 축이 성능에서 효율·가격으로 옮겨가고 있다."
+      ],
+      "source": "VentureBeat",
+      "tier": 2,
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "published": "2026-12-18",
+      "category": "기술",
+      "also_reported": ["9to5Google", "Android Authority"]
+    },
+    {
+      "title": "ChatGPT, 실시간 양방향 영상 대화 지원",
+      "original_title": "OpenAI adds live video chat to ChatGPT",
+      "summary": [
+        "OpenAI가 듣고 말하면서 카메라·화면을 동시에 보는 풀듀플렉스 영상 모델 GPT-Live-1.2를 ChatGPT에 적용했다.",
+        "영상·화면 공유는 iOS·안드로이드의 유료 요금제에 제공되고, 무료 이용자는 영상이 빠진 경량판을 쓴다.",
+        "API로도 공개돼 실시간 영상 AI 비서 경쟁이 본격화될 전망이며, 성능 수치는 OpenAI 자체 측정치다."
+      ],
+      "source": "TechCrunch",
+      "tier": 2,
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18",
+      "category": "기술",
+      "also_reported": ["Android Authority"]
+    },
+    {
+      "title": "메타, 30B 오픈웨이트 'Muse Glimmer 1.5' 공개",
+      "original_title": "Muse Glimmer 1.5 - Meta AI",
+      "summary": [
+        "메타가 아파치 2.0 라이선스의 300억 파라미터 멀티모달 오픈웨이트 모델 Muse Glimmer 1.5를 공개했다.",
+        "24GB GPU 한 장이나 32GB 맥에서 돌아가도록 설계됐고, Artificial Analysis 지수에서 40B 이하 오픈 모델 중 최고점을 받았다.",
+        "로컬 코딩·에이전트 수요를 겨냥했지만, 메타 스스로 미세조정으로 안전장치가 제거될 수 있다고 밝혔다."
+      ],
+      "source": "Meta AI (공식 발표)",
+      "tier": 2,
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "published": "2026-12-18",
+      "category": "기술",
+      "also_reported": ["Artificial Analysis"]
+    }
+  ]
+}
