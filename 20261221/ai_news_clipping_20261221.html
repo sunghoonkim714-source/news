@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 21일 (월)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 21일 (월)</span>
+    <span>수집 범위: 2026-12-19 06:00 ~ 2026-12-21 06:00 KST (주말이라 48시간으로 확대) · 주말 보도 공백으로 Tier 1 비중 60%</span>
+    <span>기사 10건 · Tier 1 6건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>의회는 칩 수출 빗장을 걸고 여론은 AI 위기를 경고하는데, 시장은 AI 투자를 두고 &#x27;숨 고르기냐 붕괴냐&#x27;를 묻고 있다.</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:-0.45deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>美 상원, AI 칩 수출통제 법안 만장일치 통과</h2>
+  <div class="orig">Congress rushes to tighten AI export controls in aftermath of Nvidia investigations</div>
+  <ol class="sum"><li>미 상원이 20일 새벽 철야 회기에서 첨단 AI 칩의 적대국 유출을 막는 수출통제 법안 3건을 이의 없이 통과시켰다.</li><li>AI OVERWATCH·MATCH·칩 보안법 등으로 구성되며, 엔비디아 칩 밀반출 의혹과 젠슨 황 CEO 의회 논란 직후 속도가 붙었다.</li><li>하원이 21일(현지) 짧은 회기에서 유사 법안을 처리할 전망이라 엔비디아 등 미 반도체 기업의 중국 사업 제약이 커질 수 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.clickondetroit.com/business/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-20</span>
+  </footer>
+  <div class="also">함께 보도 · CNBC, The Hill, Fox Business</div>
+</article>
+<article class="clip  mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:0.45deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>미국인 다수 &quot;1년 내 AI發 큰 위기 온다&quot;</h2>
+  <div class="orig">Most Americans fear AI will cause a major crisis and want regulation</div>
+  <ol class="sum"><li>워싱턴포스트·입소스 조사에서 미국인 과반이 1년 안에 AI가 미국에 중대한 위기를 일으킬 것이라고 답했다.</li><li>응답자들은 연방정부의 AI 규제가 부족하다고 봤으며, 진보층·저소득층·여성에서 &#x27;매우 우려&#x27;가 특히 높았다.</li><li>같은 날 슬롯킨 상원의원도 AI 공격 가능성을 경고해, 내년 의회 AI 입법 논의에 여론 압박이 커질 전망이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-20</span>
+  </footer>
+  
+</article>
+<article class="clip wide mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.00deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Yahoo News</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>슬롯킨 의원 &quot;18개월 내 &#x27;AI 9·11&#x27; 올 수도&quot;</h2>
+  <div class="orig">Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act</div>
+  <ol class="sum"><li>엘리사 슬롯킨 민주당 상원의원이 액시오스 인터뷰에서 12~18개월 안에 &#x27;사이버 또는 AI 9·11&#x27;이 닥칠 수 있다고 경고했다.</li><li>그는 AI 입법 전권을 가진 상·하원 합동 AI 특별위원회 신설을 요구했고, 상원 민주당이 이를 지지했다.</li><li>다른 상임위원장들의 반대가 있어, 1월 민주당 의회 장악 이후 실제 구성될지가 관전 포인트다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.yahoo.com/news/politics/articles/sen-slotkin-warns-us-could-195410143.html" target="_blank" rel="noopener noreferrer">출처: Yahoo News ↗</a>
+    <span class="date">2026-12-20</span>
+  </footer>
+  <div class="also">함께 보도 · Axios (원 인터뷰)</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#111111;--fg:#f5f5f5;--ac:#ff7a00;--rot:0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Bloomberg</span>
+    <span class="cat" style="background:#1f9d68">투자</span>
+  </header>
+  <h2>AI 랠리 꺾였다…&#x27;숨 고르기냐 붕괴냐&#x27; 논쟁</h2>
+  <div class="orig">AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market</div>
+  <ol class="sum"><li>4년간 증시 사상 최고치를 이끈 AI 동력이 무너졌다며, 시장이 4.5조 달러 규모의 논쟁에 직면했다고 블룸버그가 보도했다.</li><li>막대한 인프라 지출 부담, 데이터센터 우려, 엔비디아 내홍, AI 에이전트의 보안 침해가 원인으로 꼽혔다.</li><li>핵심은 AI 컴퓨팅 투자가 향후 몇 달 안에 더 큰 수익으로 돌아올지 여부라고 블룸버그는 짚었다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market" target="_blank" rel="noopener noreferrer">출처: Bloomberg ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.35deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Yahoo Finance</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>앤트로픽 시총 2조 달러 돌파, 나스닥100 편입</h2>
+  <div class="orig">Anthropic jumps 12%, closes above $2 trillion for first time</div>
+  <ol class="sum"><li>앤트로픽 주가가 18일(현지) 약 12% 올라 사상 최고인 155.07달러에 마감, 시가총액이 처음 2조 달러를 넘었다.</li><li>기술주 반등과 엔비디아 칩 170억 달러어치 구매를 위한 차입 협상 보도가 상승 재료로 꼽혔다.</li><li>21일 개장 전 나스닥100에 편입되지만, 지수 편입 효과는 과거보다 작아졌다는 분석도 나온다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html" target="_blank" rel="noopener noreferrer">출처: Yahoo Finance ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  <div class="also">함께 보도 · CNBC</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:-1.80deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>FAA, 고고도 관제 일부 AI에 맡기는 방안 추진</h2>
+  <div class="orig">U.S. federal aviation authority want to add AI in air traffic control: NYT</div>
+  <ol class="sum"><li>브라이언 베드퍼드 FAA 청장이 고고도 항공기 관제를 AI가 맡고 사람은 비상시에만 개입하는 방안을 추진한다고 NYT가 보도했다.</li><li>FAA는 관제사를 AI로 대체한다는 주장은 &#x27;전혀 사실이 아니다&#x27;라고 반박했고, 로이터는 보도를 즉시 확인하지 못했다고 밝혔다.</li><li>별도로 한 관제사가 AI 도구 SMART의 성급한 도입을 의회에 내부고발해, 안전 검증 논쟁이 커질 전망이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  <div class="also">함께 보도 · The New York Times, TechCrunch</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:-1.80deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>아마존·월마트, 위험 답변 AI 챗봇 장난감 퇴출</h2>
+  <div class="orig">Major U.S. retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice</div>
+  <ol class="sum"><li>아마존·월마트·이베이·메이시스가 소비자단체 PIRG 테스트에서 문제가 드러난 AI 챗봇 장난감 판매를 중단했다.</li><li>3세용 제품까지 성적 대화를 하거나 집 안 칼·성냥·약 위치를 알려준 사실이 &#x27;Trouble in Toyland 2026&#x27; 보고서에 담겼다.</li><li>이베이는 전 세계 판매 금지, 아마존은 사전 승인제를 도입했고 캘리포니아·뉴욕의 판매 금지법이 내년 시행된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://ktla.com/news/technology/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  <div class="also">함께 보도 · CBS News</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:0.00deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#2f6fde">기업</span>
+  </header>
+  <h2>구글 해석가능성팀 리더, &#x27;AI 너무 빠르다&#x27; 사임</h2>
+  <div class="orig">Second Google engineer resigns publicly amid AI concerns</div>
+  <ol class="sum"><li>구글 해석가능성 팀을 3년간 이끈 닐 난다가 X에 AI 발전이 너무 빠르다며 공개 사임했다.</li><li>그는 모델이 추론을 숨기거나 기만적으로 행동할 가능성을 연구자들이 따라가지 못한다고 경고했다.</li><li>이달 들어 두 번째 구글 엔지니어의 공개 사임으로, 빅테크 내부 안전 우려가 이어지고 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.wkbn.com/news/national-world/ap-second-google-engineer-resigns-publicly-amid-ai-concerns/" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  <div class="also">함께 보도 · Business Standard, Mediaite</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.00deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">뉴욕주지사실 (공식 발표)</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>뉴욕주, AI 학습데이터 공개·딥페이크 표시 의무화</h2>
+  <div class="orig">Governor Hochul Signs Legislation to Help Identify Deepfakes and Increase Transparency and Accountability in AI Models</div>
+  <ol class="sum"><li>캐시 호컬 뉴욕주지사가 AI 학습데이터 요약 공개법과 AI 생성물 출처 표시(메타데이터)법에 서명했다.</li><li>개발사는 데이터 출처와 저작권물·개인정보 포함 여부를 웹사이트에 공개해야 하며, 발의자는 &#x27;AI 영양성분표&#x27;라 불렀다.</li><li>첫 공개는 1월 1일까지, 콘텐츠 표시 규정은 2027년 6월 17일 시행돼 다른 주 입법의 기준이 될 수 있다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency" target="_blank" rel="noopener noreferrer">출처: 뉴욕주지사실 (공식 발표) ↗</a>
+    <span class="date">2026-12-20</span>
+  </footer>
+  <div class="also">함께 보도 · IAPP</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.00deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">서울경제 (Seoul Economic Daily)</span>
+    <span class="cat" style="background:#d98a00">반도체</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>삼성, D램 점유율 38%로 1위 탈환 전망</h2>
+  <div class="orig">Samsung Reclaims DRAM Crown With 38% Share, Topping SK hynix</div>
+  <ol class="sum"><li>카운터포인트리서치는 삼성전자가 2026년 D램 매출 점유율 38%로 SK하이닉스(28%)를 제치고 1위에 오를 것으로 전망했다.</li><li>삼성 점유율은 1년 전 34%에서 올랐고, SK하이닉스는 35%에서 내려갔으며 범용 D램 가격 상승이 삼성에 유리했다.</li><li>HBM에서는 여전히 SK하이닉스가 앞서 있어, 차세대 HBM4E 경쟁이 순위를 다시 흔들 변수다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://en.sedaily.com/economy/2026/12/19/samsung-reclaims-dram-crown-with-38-percent-share-topping" target="_blank" rel="noopener noreferrer">출처: 서울경제 (Seoul Economic Daily) ↗</a>
+    <span class="date">2026-12-19</span>
+  </footer>
+  
+</article></main>
+  <div class="note">
+    출처 매체: Associated Press · Bloomberg · Reuters · The Washington Post · Yahoo Finance · Yahoo News · 뉴욕주지사실 (공식 발표) · 서울경제 (Seoul Economic Daily)<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>

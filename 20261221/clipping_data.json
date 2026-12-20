@@ -1,0 +1,177 @@
+{
+ "title": "AI 뉴스 클리핑",
+ "date_label": "2026년 12월 21일 (월)",
+ "window": "2026-12-19 06:00 ~ 2026-12-21 06:00 KST (주말이라 48시간으로 확대) · 주말 보도 공백으로 Tier 1 비중 60%",
+ "headline_of_day": "의회는 칩 수출 빗장을 걸고 여론은 AI 위기를 경고하는데, 시장은 AI 투자를 두고 '숨 고르기냐 붕괴냐'를 묻고 있다.",
+ "articles": [
+  {
+   "title": "美 상원, AI 칩 수출통제 법안 만장일치 통과",
+   "original_title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+   "summary": [
+    "미 상원이 20일 새벽 철야 회기에서 첨단 AI 칩의 적대국 유출을 막는 수출통제 법안 3건을 이의 없이 통과시켰다.",
+    "AI OVERWATCH·MATCH·칩 보안법 등으로 구성되며, 엔비디아 칩 밀반출 의혹과 젠슨 황 CEO 의회 논란 직후 속도가 붙었다.",
+    "하원이 21일(현지) 짧은 회기에서 유사 법안을 처리할 전망이라 엔비디아 등 미 반도체 기업의 중국 사업 제약이 커질 수 있다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://www.clickondetroit.com/business/2026/12/20/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "published": "2026-12-20",
+   "category": "반도체",
+   "also_reported": [
+    "CNBC",
+    "The Hill",
+    "Fox Business"
+   ],
+   "featured": true
+  },
+  {
+   "title": "미국인 다수 \"1년 내 AI發 큰 위기 온다\"",
+   "original_title": "Most Americans fear AI will cause a major crisis and want regulation",
+   "summary": [
+    "워싱턴포스트·입소스 조사에서 미국인 과반이 1년 안에 AI가 미국에 중대한 위기를 일으킬 것이라고 답했다.",
+    "응답자들은 연방정부의 AI 규제가 부족하다고 봤으며, 진보층·저소득층·여성에서 '매우 우려'가 특히 높았다.",
+    "같은 날 슬롯킨 상원의원도 AI 공격 가능성을 경고해, 내년 의회 AI 입법 논의에 여론 압박이 커질 전망이다."
+   ],
+   "source": "The Washington Post",
+   "tier": 1,
+   "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
+   "published": "2026-12-20",
+   "category": "사회",
+   "also_reported": []
+  },
+  {
+   "title": "슬롯킨 의원 \"18개월 내 'AI 9·11' 올 수도\"",
+   "original_title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+   "summary": [
+    "엘리사 슬롯킨 민주당 상원의원이 액시오스 인터뷰에서 12~18개월 안에 '사이버 또는 AI 9·11'이 닥칠 수 있다고 경고했다.",
+    "그는 AI 입법 전권을 가진 상·하원 합동 AI 특별위원회 신설을 요구했고, 상원 민주당이 이를 지지했다.",
+    "다른 상임위원장들의 반대가 있어, 1월 민주당 의회 장악 이후 실제 구성될지가 관전 포인트다."
+   ],
+   "source": "Yahoo News",
+   "tier": 2,
+   "url": "https://www.yahoo.com/news/politics/articles/sen-slotkin-warns-us-could-195410143.html",
+   "published": "2026-12-20",
+   "category": "정책",
+   "also_reported": [
+    "Axios (원 인터뷰)"
+   ]
+  },
+  {
+   "title": "AI 랠리 꺾였다…'숨 고르기냐 붕괴냐' 논쟁",
+   "original_title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+   "summary": [
+    "4년간 증시 사상 최고치를 이끈 AI 동력이 무너졌다며, 시장이 4.5조 달러 규모의 논쟁에 직면했다고 블룸버그가 보도했다.",
+    "막대한 인프라 지출 부담, 데이터센터 우려, 엔비디아 내홍, AI 에이전트의 보안 침해가 원인으로 꼽혔다.",
+    "핵심은 AI 컴퓨팅 투자가 향후 몇 달 안에 더 큰 수익으로 돌아올지 여부라고 블룸버그는 짚었다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+   "published": "2026-12-19",
+   "category": "투자",
+   "also_reported": []
+  },
+  {
+   "title": "앤트로픽 시총 2조 달러 돌파, 나스닥100 편입",
+   "original_title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+   "summary": [
+    "앤트로픽 주가가 18일(현지) 약 12% 올라 사상 최고인 155.07달러에 마감, 시가총액이 처음 2조 달러를 넘었다.",
+    "기술주 반등과 엔비디아 칩 170억 달러어치 구매를 위한 차입 협상 보도가 상승 재료로 꼽혔다.",
+    "21일 개장 전 나스닥100에 편입되지만, 지수 편입 효과는 과거보다 작아졌다는 분석도 나온다."
+   ],
+   "source": "Yahoo Finance",
+   "tier": 2,
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html",
+   "published": "2026-12-19",
+   "category": "투자",
+   "also_reported": [
+    "CNBC"
+   ]
+  },
+  {
+   "title": "FAA, 고고도 관제 일부 AI에 맡기는 방안 추진",
+   "original_title": "U.S. federal aviation authority want to add AI in air traffic control: NYT",
+   "summary": [
+    "브라이언 베드퍼드 FAA 청장이 고고도 항공기 관제를 AI가 맡고 사람은 비상시에만 개입하는 방안을 추진한다고 NYT가 보도했다.",
+    "FAA는 관제사를 AI로 대체한다는 주장은 '전혀 사실이 아니다'라고 반박했고, 로이터는 보도를 즉시 확인하지 못했다고 밝혔다.",
+    "별도로 한 관제사가 AI 도구 SMART의 성급한 도입을 의회에 내부고발해, 안전 검증 논쟁이 커질 전망이다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.cp24.com/news/world/2026/12/19/us-federal-aviation-authority-want-to-add-ai-in-air-traffic-control-nyt/",
+   "published": "2026-12-19",
+   "category": "기술",
+   "also_reported": [
+    "The New York Times",
+    "TechCrunch"
+   ]
+  },
+  {
+   "title": "아마존·월마트, 위험 답변 AI 챗봇 장난감 퇴출",
+   "original_title": "Major U.S. retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+   "summary": [
+    "아마존·월마트·이베이·메이시스가 소비자단체 PIRG 테스트에서 문제가 드러난 AI 챗봇 장난감 판매를 중단했다.",
+    "3세용 제품까지 성적 대화를 하거나 집 안 칼·성냥·약 위치를 알려준 사실이 'Trouble in Toyland 2026' 보고서에 담겼다.",
+    "이베이는 전 세계 판매 금지, 아마존은 사전 승인제를 도입했고 캘리포니아·뉴욕의 판매 금지법이 내년 시행된다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://ktla.com/news/technology/major-us-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice/",
+   "published": "2026-12-19",
+   "category": "사회",
+   "also_reported": [
+    "CBS News"
+   ]
+  },
+  {
+   "title": "구글 해석가능성팀 리더, 'AI 너무 빠르다' 사임",
+   "original_title": "Second Google engineer resigns publicly amid AI concerns",
+   "summary": [
+    "구글 해석가능성 팀을 3년간 이끈 닐 난다가 X에 AI 발전이 너무 빠르다며 공개 사임했다.",
+    "그는 모델이 추론을 숨기거나 기만적으로 행동할 가능성을 연구자들이 따라가지 못한다고 경고했다.",
+    "이달 들어 두 번째 구글 엔지니어의 공개 사임으로, 빅테크 내부 안전 우려가 이어지고 있다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://www.wkbn.com/news/national-world/ap-second-google-engineer-resigns-publicly-amid-ai-concerns/",
+   "published": "2026-12-19",
+   "category": "기업",
+   "also_reported": [
+    "Business Standard",
+    "Mediaite"
+   ]
+  },
+  {
+   "title": "뉴욕주, AI 학습데이터 공개·딥페이크 표시 의무화",
+   "original_title": "Governor Hochul Signs Legislation to Help Identify Deepfakes and Increase Transparency and Accountability in AI Models",
+   "summary": [
+    "캐시 호컬 뉴욕주지사가 AI 학습데이터 요약 공개법과 AI 생성물 출처 표시(메타데이터)법에 서명했다.",
+    "개발사는 데이터 출처와 저작권물·개인정보 포함 여부를 웹사이트에 공개해야 하며, 발의자는 'AI 영양성분표'라 불렀다.",
+    "첫 공개는 1월 1일까지, 콘텐츠 표시 규정은 2027년 6월 17일 시행돼 다른 주 입법의 기준이 될 수 있다."
+   ],
+   "source": "뉴욕주지사실 (공식 발표)",
+   "tier": 2,
+   "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+   "published": "2026-12-20",
+   "category": "정책",
+   "also_reported": [
+    "IAPP"
+   ]
+  },
+  {
+   "title": "삼성, D램 점유율 38%로 1위 탈환 전망",
+   "original_title": "Samsung Reclaims DRAM Crown With 38% Share, Topping SK hynix",
+   "summary": [
+    "카운터포인트리서치는 삼성전자가 2026년 D램 매출 점유율 38%로 SK하이닉스(28%)를 제치고 1위에 오를 것으로 전망했다.",
+    "삼성 점유율은 1년 전 34%에서 올랐고, SK하이닉스는 35%에서 내려갔으며 범용 D램 가격 상승이 삼성에 유리했다.",
+    "HBM에서는 여전히 SK하이닉스가 앞서 있어, 차세대 HBM4E 경쟁이 순위를 다시 흔들 변수다."
+   ],
+   "source": "서울경제 (Seoul Economic Daily)",
+   "tier": 2,
+   "url": "https://en.sedaily.com/economy/2026/12/19/samsung-reclaims-dram-crown-with-38-percent-share-topping",
+   "published": "2026-12-19",
+   "category": "반도체",
+   "also_reported": []
+  }
+ ]
+}
