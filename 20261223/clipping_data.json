@@ -1,0 +1,185 @@
+{
+ "title": "AI 뉴스 클리핑",
+ "date_label": "2026년 12월 23일 (수)",
+ "window": "2026-12-22 06:00 ~ 2026-12-23 06:00 KST",
+ "headline_of_day": "미 의회가 AI 칩 수출 빗장을 걸자 반도체주가 흔들렸고, AI 투자가 언제까지 이어질지 묻는 목소리도 커졌다.",
+ "articles": [
+  {
+   "title": "美 의회, AI 칩 수출통제법 통과…中 보복 경고",
+   "original_title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "summary": [
+    "미 하원이 첨단 AI 칩의 대중 수출을 조이는 수출통제 현대화법을 331대 0으로 가결해 트럼프 대통령에게 넘겼다.",
+    "엔비디아 칩의 중국 유출에 정부 대응이 늦었다는 초당적 우려가 배경이며, 상원은 앞서 만장일치로 통과시켰다.",
+    "중국 상무부는 시행 시 '단호한 대응조치'를 예고했다. 트럼프 대통령의 서명 여부는 아직 불확실하다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://www.usnews.com/news/business/articles/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+   "published": "2026-12-22",
+   "category": "정책",
+   "also_reported": [
+    "Bloomberg",
+    "NBC News",
+    "Quartz"
+   ],
+   "featured": true
+  },
+  {
+   "title": "칩 규제 충격, 뉴욕·서울 반도체주 동반 하락",
+   "original_title": "Wall Street falls as chip export curbs jolt AI trade",
+   "summary": [
+    "칩 수출통제법 통과 여파로 22일(현지) 뉴욕 증시에서 반도체 지수가 장중 6.2%까지 밀렸다.",
+    "AMD는 약 8%, 엔비디아는 약 4% 내렸고, 앞서 서울에서는 SK하이닉스가 5.21%, 삼성전자가 3.61% 하락 마감했다.",
+    "뉴욕 수치는 장중 기준으로 종가는 확인되지 않았다. 법안 서명 여부와 중국의 대응이 다음 변수다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.mvariety.com/business/business_news/wall-street-falls-as-chip-export-curbs-jolt-ai-trade/article_89b25e76-2575-467c-b311-54d761adf623.html",
+   "published": "2026-12-22",
+   "category": "반도체",
+   "also_reported": [
+    "Bloomberg",
+    "CNBC",
+    "Seoul Economic Daily"
+   ]
+  },
+  {
+   "title": "S&P, 엔비디아 신용등급 AA-로 강등",
+   "original_title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+   "summary": [
+    "S&P 글로벌이 엔비디아 신용등급을 AA에서 AA-로 한 단계 낮추고 전망을 '부정적'으로 제시했다.",
+    "수출규제 위반 의혹 조사와 경영 감독 부실이 이유로, 지배구조 평가도 '중립'에서 '다소 부정적'으로 내렸다.",
+    "S&P는 사업·재무 기반은 여전히 견고하다고 봤지만, 부정적 전망이어서 추가 강등 가능성이 남아 있다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+   "published": "2026-12-22",
+   "category": "기업",
+   "also_reported": [
+    "Nikkei Asia",
+    "CNBC"
+   ]
+  },
+  {
+   "title": "인텔, 中서 AI 칩 200만 개 구매 약속 확보",
+   "original_title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+   "summary": [
+    "인텔이 바이트댄스·알리바바·텐센트 등에서 AI 칩 '크레센트 아일랜드' 200만 개 이상의 구매 약속을 받았다고 로이터가 보도했다.",
+    "익명 소식통 기준 160억~220억 달러 규모로, 엔비디아가 일부 칩의 중국 출하를 멈춘 틈을 파고들었다.",
+    "확정 주문인지는 소식통 말이 엇갈린다. 양산은 2027년 2분기 예정이고, 새 수출통제법도 변수로 남는다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
+   "published": "2026-12-22",
+   "category": "반도체",
+   "also_reported": [
+    "Tom's Hardware"
+   ]
+  },
+  {
+   "title": "백악관 AI 태스크포스 \"기존 법으로 단속\"",
+   "original_title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+   "summary": [
+    "트럼프 행정부 AI 태스크포스가 기존 연방법으로 AI 피해를 적극 단속하라는 19쪽 분량의 메모를 냈다.",
+    "아동 피해, 사기·금융범죄, 사이버공격, 국가안보를 4대 위험으로 꼽았고 퍼거슨 FTC 위원장이 작성을 이끌었다.",
+    "기업에 새 의무나 벌칙을 부과하지는 않는다. 다만 과도기에 새 권한이 필요할 가능성은 배제하지 않았다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+   "published": "2026-12-22",
+   "category": "정책",
+   "also_reported": [
+    "Bloomberg Government"
+   ]
+  },
+  {
+   "title": "앤트로픽, 나스닥100 편입 후 이틀째 급락",
+   "original_title": "Anthropic's Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit",
+   "summary": [
+    "앤트로픽 주가가 22일(현지) 오후 장중 약 9% 떨어져 이틀간 낙폭이 13%로 커졌다고 블룸버그가 전했다.",
+    "나스닥100 편입 첫날인 21일에는 4.2% 내린 148.50달러로 마감했고, 이튿날 칩 규제발 AI주 매도가 겹쳤다.",
+    "상장 이후 가장 가파른 이틀 하락세다. 22일 종가는 수집 시점까지 확인되지 않았다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+   "published": "2026-12-22",
+   "category": "투자",
+   "also_reported": [
+    "Yahoo Finance",
+    "Quartz"
+   ]
+  },
+  {
+   "title": "투자자 73% \"AI 설비투자 2028년 내 정점\"",
+   "original_title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
+   "summary": [
+    "바클레이스가 투자자 288명을 조사한 결과 약 73%가 AI 인프라 투자가 2년 안에 정점을 찍을 것으로 봤다.",
+    "응답자 55%는 2027년, 70%는 2028년 빅테크 설비투자가 시장 전망치를 밑돌 것으로 예상했다.",
+    "그래도 57%는 투자 수익이 조달 비용을 웃돌 것으로 봤다. 최대 위험으로는 AI 수요·수익화 부진이 꼽혔다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/investors-see-ai-capex-peaking-by-2028-barclays-survey-shows",
+   "published": "2026-12-22",
+   "category": "투자",
+   "also_reported": [
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "SAP, 佛 AI 스타트업 피그먼트 인수 협상",
+   "original_title": "SAP in Talks to Buy Pigment in Biggest Deal Under CEO Klein",
+   "summary": [
+    "SAP가 프랑스 AI 경영계획 소프트웨어 기업 피그먼트를 인수하기 위한 독점 협상에 들어갔다.",
+    "금액은 비공개지만 CNBC는 소식통을 인용해 약 30억 달러로 보도했고, 10월 투자 당시 기업가치는 23억 달러였다.",
+    "블룸버그에 따르면 클라인 CEO 체제의 최대 거래다. 규제 승인을 거쳐 2027년 상반기 마무리가 목표다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+   "published": "2026-12-22",
+   "category": "기업",
+   "also_reported": [
+    "Financial Times",
+    "CNBC"
+   ]
+  },
+  {
+   "title": "AI 스타트업들, 모델 비용에 '역마진'",
+   "original_title": "AI startups face negative gross margins on OpenAI, Anthropic costs",
+   "summary": [
+    "로고·시에라·하비·퍼플렉시티가 한때 매출총이익률 마이너스를 기록했다고 블룸버그 보도를 인용해 쿼츠가 전했다.",
+    "OpenAI·앤트로픽 등의 모델 사용료가 주원인으로, 로고는 3분기 말 -167%까지 내려갔다.",
+    "로고를 뺀 3곳은 이 비율이 플러스로 돌아섰다. 오픈소스 활용 등 비용 절감이 AI 앱 기업의 생존 변수로 떠올랐다."
+   ],
+   "source": "Quartz",
+   "tier": 2,
+   "url": "https://qz.com/ai-startups-negative-gross-margins-openai-anthropic-costs-122226",
+   "published": "2026-12-22",
+   "category": "기업",
+   "also_reported": [
+    "Bloomberg",
+    "The Next Web"
+   ]
+  },
+  {
+   "title": "OpenAI '스카이다이브' 써보니 \"유용하나 비싸\"",
+   "original_title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
+   "summary": [
+    "블룸버그가 음성으로 컴퓨터를 조작하는 OpenAI '스카이다이브'를 약 일주일 써본 평가를 내놨다.",
+    "파일 정리와 양식 작성 같은 잡무에는 시간을 아껴주지만, 화면을 계속 영상으로 읽어 사생활 우려가 있다고 짚었다.",
+    "비용도 높아 종일 쓰는 비서보다는 특정 작업용에 알맞다는 평가다. 현재는 맥용 ChatGPT 앱에서만 쓸 수 있다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+   "published": "2026-12-22",
+   "category": "기술",
+   "also_reported": []
+  }
+ ]
+}
