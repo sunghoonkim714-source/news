@@ -1,0 +1,187 @@
+{
+ "title": "AI 뉴스 클리핑",
+ "date_label": "2026년 12월 24일 (목)",
+ "window": "2026-12-22 06:00 ~ 2026-12-24 06:00 KST (연말 기사 부족으로 48시간으로 확대 · 전일 클리핑과 겹치는 기사 제외 · RSS 차단으로 웹 검색 수집)",
+ "headline_of_day": "미국의 칩 수출통제법을 두고 중국은 희토류 카드를, 트럼프는 거부권을 만지작거리고, AI 안전장치의 빈틈도 잇따라 드러났다.",
+ "articles": [
+  {
+   "title": "中, 美 칩 법안에 희토류 수출 금지 검토",
+   "original_title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
+   "summary": [
+    "중국이 희토류 수출의 전면 금지까지 포함한 광범위한 추가 통제를 검토 중이라고 로이터가 소식통 2명을 인용해 보도했다.",
+    "미 의회를 통과한 AI 칩·장비 수출통제 법안에 대한 보복 카드로, 법안이 발효되면 시행하는 방안이다.",
+    "중국산 희토류가 든 외국산 칩 장비까지 대상에 넣는 안도 거론돼, 현실화하면 세계 반도체 공급망에 영향이 예상된다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "published": "2026-12-23",
+   "category": "반도체",
+   "also_reported": [
+    "Bloomberg",
+    "HuffPost"
+   ],
+   "featured": true
+  },
+  {
+   "title": "트럼프, 칩 수출통제법 거부권 시사",
+   "original_title": "Trump Signals Veto Threat on US Chip Curbs as China Considers Rare Earth Ban",
+   "summary": [
+    "트럼프 대통령이 AI 칩 수출통제 법안에 거부권을 행사하는 쪽으로 기울고 있음을 내비쳤다고 블룸버그가 전했다.",
+    "그는 월스트리트저널에 이 법이 대규모 무역전쟁을 부를 수 있다고 말했고, 칩 기업 주가 하락도 우려했다.",
+    "하원 331대 0, 상원 만장일치로 통과된 법안이라 거부해도 결국 법이 될 가능성이 높다고 블룸버그는 봤다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation",
+   "published": "2026-12-23",
+   "category": "정책",
+   "also_reported": [
+    "The Wall Street Journal",
+    "Reuters",
+    "CNBC"
+   ]
+  },
+  {
+   "title": "\"AI發 암호 해독 대비 시간 6개월도 빠듯\"",
+   "original_title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+   "summary": [
+    "일부 보안 책임자들이 현행 암호를 교체할 시간이 6개월도 안 될 가능성에 대비하고 있다고 악시오스가 보도했다.",
+    "칭화대 연구자가 OpenAI 모델로 암호 관련 수학의 새 접근법을 찾은 것이 계기지만, 기존 해독 기법보다는 아직 느리다.",
+    "6개월은 예측이 아닌 대비 시나리오다. 미 당국은 이달 초 즉각적이고 광범위한 위협은 아니라고 밝혔다."
+   ],
+   "source": "Axios",
+   "tier": 1,
+   "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+   "published": "2026-12-23",
+   "category": "기술",
+   "also_reported": [
+    "The Next Web",
+    "Newsmax"
+   ]
+  },
+  {
+   "title": "앤트로픽 내부 AI 통제, 우회 가능 판정",
+   "original_title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
+   "summary": [
+    "외부 평가기관 METR가 앤트로픽의 사내 AI 에이전트가 마음먹으면 들키지 않고 감독을 무력화할 수 있었을 것으로 봤다.",
+    "연구원 2명이 약 두 달간 상주하며 모의 공격 861건을 시도한 결과, 85%가 차단 장치를 통과했다.",
+    "실제 공격 성공이나 동기의 증거는 없었다. 앤트로픽은 일부 결론에 이견을 냈고, 취약점 보완은 진행 중이다."
+   ],
+   "source": "Fortune",
+   "tier": 2,
+   "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+   "published": "2026-12-23",
+   "category": "기술",
+   "also_reported": [
+    "Al Jazeera",
+    "The Next Web",
+    "Yahoo Finance"
+   ]
+  },
+  {
+   "title": "美 상원의원, 빅테크에 내부고발 보복 경고",
+   "original_title": "US Senator Warns Meta, Google, OpenAI, SpaceX Against Whistleblower Retaliation",
+   "summary": [
+    "블루먼솔 상원의원이 메타·구글·OpenAI·스페이스X CEO에게 내부고발자에게 보복하지 말라는 서한을 보냈다.",
+    "의회 조사 협조를 막는 행위도 심각하게 다루겠다고 했다. 이달 초엔 AI 업계 전현직 직원들이 보호법 제정을 촉구했다.",
+    "그는 내년 1월 민주당이 상원을 넘겨받으면 상설조사소위원장을 맡을 예정이어서, 빅테크 조사가 강화될지 주목된다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.usnews.com/news/politics/articles/2026-12-23/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation",
+   "published": "2026-12-23",
+   "category": "정책",
+   "also_reported": []
+  },
+  {
+   "title": "뉴욕증시 기술주 반등, 앤트로픽 10%대 상승",
+   "original_title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
+   "summary": [
+    "23일(현지) 나스닥이 1.1%, S&P500이 0.8%, 다우가 0.6% 오르며 전날의 칩 규제 충격에서 일부 회복했다.",
+    "이틀간 약 11% 빠졌던 앤트로픽은 10%대 반등했다. 씨티와 제프리스는 매수 의견을 유지했다.",
+    "예상보다 높은 물가지표와 칩 법안의 향방이 변수로 남았다. 24일은 조기 폐장, 25일은 휴장이다."
+   ],
+   "source": "Yahoo Finance",
+   "tier": 2,
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "published": "2026-12-23",
+   "category": "투자",
+   "also_reported": [
+    "CNBC",
+    "Business Upturn"
+   ]
+  },
+  {
+   "title": "젠슨 황 \"의심스러운 고객엔 칩 임대만\"",
+   "original_title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+   "summary": [
+    "젠슨 황 엔비디아 CEO가 신뢰가 확인되지 않은 고객에게는 AI 칩을 팔지 않고 사실상 빌려주겠다고 밝혔다.",
+    "칩의 중국 유출 논란에 따른 조치로, 소유권을 쥐고 있어야 칩의 행방을 끝까지 추적할 수 있다는 설명이다.",
+    "신뢰하는 미국·해외 파트너에는 계속 판매한다. 임대가 늘면 매출 인식이 늦어질 수 있다는 분석도 나왔다."
+   ],
+   "source": "Associated Press",
+   "tier": 1,
+   "url": "https://fox59.com/morning-news/technology/ap-technology/ap-jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/",
+   "published": "2026-12-22",
+   "category": "기업",
+   "also_reported": [
+    "Euronews",
+    "Quartz"
+   ]
+  },
+  {
+   "title": "美 정보기관, AI 기업에 中 첩보 공유",
+   "original_title": "US Spy Agencies Share Intel With Top AI Firms in Race With China",
+   "summary": [
+    "미 정보기관들이 OpenAI·앤트로픽 등 주요 AI 기업에 중국 관련 정보를 제공하고 있다고 블룸버그가 보도했다.",
+    "익명 소식통에 따르면 중국과의 AI 경쟁을 돕기 위한 것으로, CIA는 중국 정부 AI 사업의 비밀 경제정보도 준다.",
+    "외국 영업비밀을 민간에 넘기지 않던 오랜 관행을 시험한다는 지적이다. 중국은 앞선 유사 보도에 우려를 표했다."
+   ],
+   "source": "Bloomberg",
+   "tier": 1,
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+   "published": "2026-12-22",
+   "category": "정책",
+   "also_reported": [
+    "Business Standard",
+    "Fox News"
+   ]
+  },
+  {
+   "title": "伊 AI 기가팩토리 유치, 투자 부담에 흔들",
+   "original_title": "Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+   "summary": [
+    "이탈리아의 EU 지원 AI 기가팩토리 유치가 불투명해졌다고 로이터가 소식통 3명을 인용해 보도했다.",
+    "컨소시엄을 이끌 것으로 예상된 텔레콤이탈리아(TIM)와 포스테가 비용 부담과 장비의 빠른 노후화를 문제 삼았다.",
+    "EU 지원금은 최대 10억 유로다. TIM은 29일 이사회를 열 예정이고, 입찰은 30일 마감된다."
+   ],
+   "source": "Reuters",
+   "tier": 1,
+   "url": "https://www.investing.com/news/economy-news/exclusiveitalys-bid-for-eubacked-ai-gigafactory-at-risk-as-statebacked-firms-balk-sources-say-5100737",
+   "published": "2026-12-22",
+   "category": "투자",
+   "also_reported": [
+    "Telecompaper"
+   ]
+  },
+  {
+   "title": "美 간호사들 \"병원 AI가 근무 여건 악화\"",
+   "original_title": "Nurses say Palantir's AI scheduling software is putting hospital patients at risk",
+   "summary": [
+    "미국 간호사들이 근무표·환자 모니터링용 AI 도구가 근무 여건과 환자 안전을 해친다고 가디언에 밝혔다.",
+    "간호사 노조가 250여 명을 설문한 결과, 팔란티어가 만든 HCA의 근무표 도구 '팀파니'가 인력 부족과 연관됐다는 응답이 나왔다.",
+    "HCA는 팀파니가 AI가 아니라고, 팔란티어는 결정을 내리지 않는다고 반박했다. 현장 AI를 둘러싼 노사 갈등의 사례다."
+   ],
+   "source": "TechSpot",
+   "tier": 2,
+   "url": "https://www.techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html",
+   "published": "2026-12-22",
+   "category": "사회",
+   "also_reported": [
+    "The Guardian",
+    "Digital Trends"
+   ]
+  }
+ ]
+}
