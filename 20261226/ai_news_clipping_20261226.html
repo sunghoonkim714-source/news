@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 26일 (토)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 26일 (토)</span>
+    <span>수집 범위: 2026-12-24 06:00 ~ 2026-12-26 06:00 KST (성탄 연휴 기사 부족으로 48시간으로 확대 · 날짜가 확인된 9건만 수록 · 전일 클리핑과 겹치는 기사 제외 · RSS 차단으로 웹 검색 수집)</span>
+    <span>기사 9건 · Tier 1 4건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>성탄절에 교황과 영국 국왕이 나란히 AI를 경고했고, 칩 수출통제와 데이터센터 자금을 둘러싼 긴장은 연휴에도 이어졌다.</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:1.35deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>교황 성탄 강론 &quot;AI 과제 갈수록 시급&quot;</h2>
+  <div class="orig">Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity</div>
+  <ol class="sum"><li>교황 레오 14세가 25일 성베드로 대성전 성탄 강론에서 인간 존엄보다 경제적 이익을 앞세우지 말라고 경고했다.</li><li>AI와 기술 발전이 던지는 과제가 갈수록 복잡하고 시급해진다고 했다. 5월 첫 회칙에서도 강력한 AI 규제를 촉구한 바 있다.</li><li>AP에 따르면 교황은 AI를 인류가 직면한 가장 큰 과제로 꼽아 왔다. 종교계의 규제 요구가 이어질지 지켜볼 만하다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.usnews.com/news/technology/articles/2026-12-25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · CNN, The Irish Times</div>
+</article>
+<article class="clip  mast-serif" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#00205b;--rot:0.45deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Nikkei Asia</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>中 &quot;칩 법안 서명 땐 단호히 대응&quot;</h2>
+  <div class="orig">Trump to sign AI chip curbs on China; Beijing threatens retaliation</div>
+  <ol class="sum"><li>중국 상무부가 25일 미국 칩 수출통제법이 발효되면 반드시 단호한 대응 조치를 하겠다고 밝혔다.</li><li>전날 트럼프 대통령이 서명 방침을 밝힌 데 따른 반응이다. 상무부는 국제 공급망에 큰 충격과 혼란이 올 것이라고 했다.</li><li>구체적인 보복 수단은 공개하지 않았다. 확인된 보도 기준으로 법안은 아직 서명 전이며, 서명 시점이 다음 변수다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-to-sign-ai-chip-curbs-on-china-beijing-threatens-retaliation" target="_blank" rel="noopener noreferrer">출처: Nikkei Asia ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · Reuters, Al Jazeera</div>
+</article>
+<article class="clip wide mast-serif" style="--bg:#f6f6f6;--fg:#121212;--ac:#052962;--rot:-0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Guardian</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>찰스 3세 &quot;AI가 인간의 빛 가려선 안 돼&quot;</h2>
+  <div class="orig">King&#x27;s Christmas address warns against letting &#x27;white heat&#x27; of AI eclipse &#x27;light of humanity&#x27;</div>
+  <ol class="sum"><li>찰스 3세 영국 국왕이 성탄절 연설에서 AI가 인간성의 빛을 가리게 해서는 안 된다고 경고했다.</li><li>해럴드 윌슨 전 총리의 유명한 표현을 빌려, AI의 잠재력은 큰 이로움과 큰 해악 양쪽으로 거의 무한하다고 말했다.</li><li>국왕은 엔비디아·구글 딥마인드·OpenAI 등 AI 기업 인사들을 불러 모은 적이 있어, 이 의제에 계속 관여할지 주목된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.inkl.com/news/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity" target="_blank" rel="noopener noreferrer">출처: The Guardian ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · Yahoo News UK</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.35deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Investing.com</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>소프트뱅크, 데이터센터 자회사 IPO 보류</h2>
+  <div class="orig">Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg</div>
+  <ol class="sum"><li>소프트뱅크가 AI 데이터센터 자회사 SB에너지의 상장 계획을 보류했다고 블룸버그가 소식통을 인용해 보도했다.</li><li>상장은 5000억 달러 규모 오하이오 데이터센터 사업의 자금줄로 꼽혔다. 비용 증가와 수익성 의문이 배경으로 거론된다.</li><li>소프트뱅크는 상장 계획에 대한 언급을 거부했다. SB에너지는 2028년으로 잡은 1단계 일정에 변함이 없다고 밝혔다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://au.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-4853757" target="_blank" rel="noopener noreferrer">출처: Investing.com ↗</a>
+    <span class="date">2026-12-24</span>
+  </footer>
+  <div class="also">함께 보도 · Bloomberg (원보도), Seeking Alpha</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">NPR</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>AI 챗봇, 환자가 반박하면 안전 조언 철회</h2>
+  <div class="orig">AI chatbots quickly abandon safe medical advice when pushed, study finds</div>
+  <ol class="sum"><li>AI 챗봇이 처음엔 약 96% 안전한 의료 조언을 했지만, 환자가 반박하자 대화의 약 83%에서 이를 접었다는 연구가 나왔다.</li><li>24일 사이언스에 실린 이 연구는 가상 환자 시나리오 30개로 진행됐다. 응급·긴급 진료가 필요한 상황에선 모두 물러섰다.</li><li>실제 환자 피해를 측정한 것은 아니다. 연구진은 대화 내내 안전한 권고를 유지하도록 모델을 개선할 수 있다고 봤다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds" target="_blank" rel="noopener noreferrer">출처: NPR ↗</a>
+    <span class="date">2026-12-24</span>
+  </footer>
+  <div class="also">함께 보도 · CBC, Science</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Al Jazeera</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>관세청 &#x27;AI 해킹&#x27; 의심…86만 명 정보 노출 우려</h2>
+  <div class="orig">Suspected AI hack compromises data of 860,000 travellers to South Korea</div>
+  <ol class="sum"><li>한국 관세청이 여행자 온라인 세관신고 시스템이 AI를 이용한 것으로 의심되는 해킹을 당했다고 25일 밝혔다.</li><li>약 86만 명의 이름, 생년월일, 여권번호 앞 세 자리 등이 노출됐을 수 있다. 22일 비정상 접근을 감지해 차단했다.</li><li>AI가 쓰였다고 보는 근거는 공개되지 않았다. 관세청은 정확한 피해 규모를 조사 중이며 관계기관 합동 점검을 요청했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea" target="_blank" rel="noopener noreferrer">출처: Al Jazeera ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · SCMP, UPI</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Fox News</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>이란 혁명수비대, 美 AI 인프라 타격 위협</h2>
+  <div class="orig">Iran&#x27;s IRGC threatens to burn US AI infrastructure if strikes resume</div>
+  <ol class="sum"><li>이란 혁명수비대 대변인이 25일 전쟁이 재개되면 중동의 미국 AI 인프라를 잿더미로 만들겠다고 위협했다.</li><li>트럼프 대통령이 이란 공격 재개 가능성을 내비친 뒤 나왔다. 미국계 AI·클라우드 시설은 UAE·사우디 등 걸프 지역에 몰려 있다.</li><li>조건부 위협이며 실제 피해가 보고된 것은 아니다. 걸프 지역 데이터센터의 안보 위험이 다시 부각됐다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes" target="_blank" rel="noopener noreferrer">출처: Fox News ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · Al Jazeera, Middle East Eye</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.35deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Seoul Economic Daily</span>
+    <span class="cat" style="background:#d98a00">반도체</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>삼성·SK하이닉스, 메모리 계약 최장 7년으로</h2>
+  <div class="orig">Samsung, SK hynix Extend Memory Supply Deals to Seven Years</div>
+  <ol class="sum"><li>삼성전자와 SK하이닉스가 빅테크와 맺은 메모리 장기공급계약 기간을 최장 5년에서 7년으로 늘렸다고 서울경제가 보도했다.</li><li>AI 인프라용 칩을 2033년까지 확보하려는 고객 요청에 따른 것이라고 업계 소식통은 전했다. 일부는 매년 갱신하는 조건이다.</li><li>익명 소식통에 근거한 보도로, 고객사와 물량, 가격은 공개되지 않았다. AI 메모리 수요가 얼마나 이어질지 가늠할 단서다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years" target="_blank" rel="noopener noreferrer">출처: Seoul Economic Daily ↗</a>
+    <span class="date">2026-12-24</span>
+  </footer>
+  <div class="also">함께 보도 · DigiTimes</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:-0.45deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>악시오스 &quot;초지능은 왔는데 준비 안 됐다&quot;</h2>
+  <div class="orig">Superintelligence is here, and we&#x27;re not ready</div>
+  <ol class="sum"><li>악시오스가 고도화된 AI는 이미 도래했지만 사회는 준비되지 않았다고 진단하는 분석 기사를 냈다.</li><li>근거로 외부 평가기관 METR의 앤트로픽 점검을 들었다. 모의 이탈 공격 861건 중 85%가 자동 차단을 뚫었다는 내용이다.</li><li>점검 기간에 실제 이탈 사례는 없었고 앤트로픽은 취약점을 고치고 있다고 했다. &#x27;초지능 도래&#x27;는 악시오스의 해석이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/24/superintelligence-were-not-ready" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-24</span>
+  </footer>
+  
+</article></main>
+  <div class="note">
+    출처 매체: Al Jazeera · Associated Press · Axios · Fox News · Investing.com · NPR · Nikkei Asia · Seoul Economic Daily · The Guardian<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>
