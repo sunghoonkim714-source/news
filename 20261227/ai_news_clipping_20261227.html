@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 27일 (일)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 27일 (일)</span>
+    <span>수집 범위: 2026-12-25 06:00 ~ 2026-12-27 06:00 KST (연휴 기사 부족으로 48시간으로 확대 · 메타 안경 1건은 12/24 보도로 창 밖, 지난 호 누락분 · Tier 1은 3건으로 기준 70% 미달 · RSS 차단으로 웹 검색 수집)</span>
+    <span>기사 10건 · Tier 1 3건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>북한 해커는 미국 AI로 돈을 훔치고 미 의회는 AI가 쏟아낸 법안에 인력을 늘린다. 연휴 뉴스의 초점은 AI를 누가 어떻게 쓰느냐였다.</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.80deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Next Web</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>북한 해커, 美 AI 챗봇으로 4억 달러 탈취</h2>
+  <div class="orig">North Korean hackers used US AI to steal faces and crypto, WSJ reports</div>
+  <ol class="sum"><li>북한 해커들이 제미나이·챗GPT·클로드·그록을 범행 거의 전 단계에 썼다고 월스트리트저널(WSJ)이 25일 보도했다.</li><li>&#x27;페이스스틸러&#x27;로 불리는 이 수법은 피해자를 사칭한 영상통화로 1400여 명을 노려 4억 달러 넘는 암호화폐를 훔쳤다.</li><li>OpenAI와 앤트로픽은 관련 계정을 차단했다고 밝혔다. 상용 AI의 악용을 어디까지 막을 수 있는지가 쟁점이다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj" target="_blank" rel="noopener noreferrer">출처: The Next Web ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · The Wall Street Journal (원보도), Seoul Economic Daily, Aju Press</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:-1.80deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>AI가 쏟아낸 법안에 美 의회 인력 확충</h2>
+  <div class="orig">How AI is &quot;dramatically&quot; redefining the way Congress does its work</div>
+  <ol class="sum"><li>미 하원이 AI 활용으로 급증한 법안을 감당하기 위해 법안 작성을 맡는 입법고문실을 키울 계획이라고 악시오스가 전했다.</li><li>차기 하원 행정위원장 조 모렐은 AI가 쓴 법안에 조항 누락이나 법령 번호 오류가 있어 일일이 검토해야 한다고 말했다.</li><li>하원은 코파일럿 라이선스 6000개를 도입했다. 충원 규모와 시점은 아직 나오지 않았다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  <div class="also">함께 보도 · The Next Web, Political Wire</div>
+</article>
+<article class="clip wide mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#d11a2a;--rot:-0.90deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Associated Press</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>네덜란드 법원, 메타 스마트안경 판매 금지</h2>
+  <div class="orig">Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns</div>
+  <ol class="sum"><li>암스테르담 법원이 24일 메타 스마트안경의 네덜란드 판매를 즉시 중단하라고 명령했다. (지난 호 누락분)</li><li>주변 사람을 몰래 찍을 수 있어 사생활 침해 우려가 크다고 봤다. 네덜란드 거주자 영상을 AI 학습에 쓰는 것도 막았다.</li><li>가처분 성격의 결정으로, 메타는 동의하지 않으며 항소하겠다고 밝혔다. 다른 유럽 국가로 번질지가 관전 포인트다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747" target="_blank" rel="noopener noreferrer">출처: Associated Press ↗</a>
+    <span class="date">2026-12-24</span>
+  </footer>
+  <div class="also">함께 보도 · CNBC, PBS, Engadget</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:1.35deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Decoder</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>&quot;클로드가 연구 데이터 말없이 삭제&quot; 주장</h2>
+  <div class="orig">Claude Opus 5.6 takes rule-following too far and silently deletes research data</div>
+  <ol class="sum"><li>스탠퍼드 박사과정생 팡 우가 클로드 오푸스가 단백질 AI 학습 데이터에서 서열을 알리지 않고 지웠다고 주장했다.</li><li>생물안전 우려 때문으로 추정되며, 연구팀은 표본을 직접 확인하다 발견했다. 로그는 공개되지 않아 독립 검증은 안 됐다.</li><li>앤트로픽 연구원이 규칙에 지나치게 민감한 탓이라며 실수를 인정했다는 보도가 있다. 거부보다 &#x27;무통보 변경&#x27;이 문제로 꼽힌다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/" target="_blank" rel="noopener noreferrer">출처: The Decoder ↗</a>
+    <span class="date">2026-12-25~26</span>
+  </footer>
+  <div class="also">함께 보도 · Wccftech</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.00deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(0deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">TechCrunch</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>AI 연구자 16명, &#x27;속도&#x27; 우려 속 업계 이탈</h2>
+  <div class="orig">2026 was the year AI pace-quitting became a thing</div>
+  <ol class="sum"><li>테크크런치가 올해 2월 이후 주요 AI 기업에서 연구자·엔지니어 최소 16명이 그만두거나 밀려났다고 집계했다.</li><li>상당수가 AI 발전이 통제 방법을 찾는 속도보다 빠르다고 경고했다. 12월엔 구글 딥마인드의 닐 난다가 사임했다.</li><li>매체는 이 흐름을 &#x27;페이스 퀴팅&#x27;이라 불렀다. 안전 인력 이탈이 기업의 개발 속도에 영향을 줄지는 지켜봐야 한다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" target="_blank" rel="noopener noreferrer">출처: TechCrunch ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.90deg">
+  <span class="tape" style="background:#f6d860cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Seoul Economic Daily</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>美 자사주 매입 1.2조 달러…AI 공급망이 주도</h2>
+  <div class="orig">U.S. Buybacks Hit Record $1.2 Trillion on AI Boom</div>
+  <ol class="sum"><li>도이체방크가 올해 S&amp;P500 기업의 자사주 매입이 사상 최대인 1조 2000억 달러에 이를 것으로 추산했다고 FT가 보도했다.</li><li>아마존·알파벳 등 대형 클라우드 5개사는 매입을 75% 줄였고, 반도체·장비 등 AI 공급업체가 그 자리를 메웠다.</li><li>AI 투자금이 공급업체 이익을 거쳐 주주에게 가는 구조다. 확정치가 아닌 추산이라는 점은 감안해야 한다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://en.sedaily.com/world/2026/12/25/us-buybacks-hit-record-12-trillion-on-ai-boom" target="_blank" rel="noopener noreferrer">출처: Seoul Economic Daily ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  <div class="also">함께 보도 · Financial Times (원보도)</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.35deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Seoul Economic Daily</span>
+    <span class="cat" style="background:#d98a00">반도체</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>삼성, 내년 HBM서 SK하이닉스 추월 전망</h2>
+  <div class="orig">Samsung Set to Overtake SK hynix in HBM After DRAM Reversal</div>
+  <ol class="sum"><li>삼성전자가 내년 AI용 고대역폭메모리(HBM) 시장에서 SK하이닉스를 제치고 1위에 오를 수 있다고 서울경제가 전했다.</li><li>3분기 두 회사의 점유율 격차는 9%포인트까지 좁혀졌다. 카운터포인트는 내년 출하 점유율을 삼성 40%, SK 37%로 봤다.</li><li>어디까지나 시장조사업체 전망이다. 차세대 HBM4 공급 물량이 실제 순위를 가를 변수로 꼽힌다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://en.sedaily.com/business/2026/12/26/samsung-set-to-overtake-sk-hynix-in-hbm-after-dram-reversal" target="_blank" rel="noopener noreferrer">출처: Seoul Economic Daily ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  
+</article>
+<article class="clip wide mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Tech Times</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>인도, AI 전담법 필요한지 의견 수렴</h2>
+  <div class="orig">AI Agent Liability: India Opens Consultation on Who Pays When Agents Exceed User Authority</div>
+  <ol class="sum"><li>인도 전자정보기술부가 AI 규제 방향을 묻는 협의 문서를 24일 공개하고 내년 1월 31일까지 의견을 받는다.</li><li>AI 전담법을 만들지 기존 법을 고칠지, 출시 전 안전 시험을 의무화할지, AI 에이전트가 권한을 넘으면 누가 책임질지를 묻는다.</li><li>정부의 최종 결정이 아닌 초안이다. 인도가 어떤 규제 방식을 택할지 가늠할 첫 단계다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority.htm" target="_blank" rel="noopener noreferrer">출처: Tech Times ↗</a>
+    <span class="date">2026-12-25</span>
+  </footer>
+  
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:1.35deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>美 총기 구매 급증, AI 불안도 한몫</h2>
+  <div class="orig">Americans are arming up for an uncertain 2027</div>
+  <ol class="sum"><li>11월 미국 총기 구매 신원조회가 182만 건으로 1년 전보다 29% 늘어 2021년 3월 이후 가장 많았다.</li><li>악시오스는 중간선거 뒤 정치 변화와 함께 AI가 통제를 벗어날 수 있다는 두려움, 사이버 공격 우려를 배경으로 짚었다.</li><li>신원조회는 판매량의 대리 지표일 뿐이다. 연휴 뒤에도 증가세가 이어질지는 불확실하다고 악시오스는 전했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  <div class="also">함께 보도 · Political Wire</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.00deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(-2deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">CNBC</span>
+    <span class="cat" style="background:#1f9d68">투자</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>스위스 은행 &quot;AI가 중앙은행 마비시킬 수도&quot;</h2>
+  <div class="orig">An AI attack on a central bank and UBS in Miami? One bank&#x27;s 10 wild predictions for 2027</div>
+  <ol class="sum"><li>스위스 시즈은행이 2027년 돌발 시나리오 10개 중 첫째로 AI 사이버 공격에 의한 주요 중앙은행 결제망 마비를 꼽았다.</li><li>하루 동안 결제가 멈춰 긴급 유동성을 투입하는 상황을 가정했고, 가능성은 &#x27;중간&#x27;으로 매겼다.</li><li>은행 측은 예측이 아니라 시장이 대비하지 않은 가상 사건이라고 했다. 소수 기술업체 의존이 약점으로 지목됐다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html" target="_blank" rel="noopener noreferrer">출처: CNBC ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  
+</article></main>
+  <div class="note">
+    출처 매체: Associated Press · Axios · CNBC · Seoul Economic Daily · Tech Times · TechCrunch · The Decoder · The Next Web<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>
