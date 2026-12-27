@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 뉴스 클리핑 · 2026년 12월 28일 (월)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#e9e1d3;--ink:#1d1b18}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%,rgba(255,255,255,.55),transparent 40%),
+    radial-gradient(circle at 80% 70%,rgba(120,90,50,.10),transparent 45%),
+    repeating-linear-gradient(45deg,rgba(0,0,0,.018) 0 2px,transparent 2px 6px),
+    var(--paper);
+  min-height:100vh;padding:48px 28px 80px;
+}
+.wrap{max-width:1320px;margin:0 auto}
+.masthead-top{text-align:center;border-top:4px double var(--ink);border-bottom:4px double var(--ink);padding:18px 0 14px;margin-bottom:12px}
+.masthead-top .kicker{letter-spacing:.35em;font-size:12px;text-transform:uppercase;opacity:.7}
+.masthead-top h1{font-family:Georgia,"Times New Roman","Noto Serif KR","Batang",serif;font-size:clamp(40px,6vw,76px);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:6px 0}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;border-bottom:1px solid var(--ink);padding:6px 2px 10px;margin-bottom:22px}
+.hod{
+  font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:clamp(18px,2.2vw,24px);font-style:italic;
+  background:#1d1b18;color:#f4efe6;padding:16px 22px;margin:0 auto 34px;max-width:900px;
+  transform:rotate(-.6deg);box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.hod b{font-style:normal;color:#f6d860;margin-right:8px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:30px 26px;align-items:start}
+.clip{
+  position:relative;background:var(--bg);color:var(--fg);padding:26px 22px 18px;
+  transform:rotate(var(--rot));transition:transform .25s ease,box-shadow .25s ease;
+  box-shadow:0 1px 1px rgba(0,0,0,.08),2px 8px 18px rgba(60,40,20,.18);
+  border-top:5px solid var(--ac);
+  clip-path:polygon(0 1%,3% 0,22% .8%,47% 0,71% 1%,96% 0,100% 1.2%,99.4% 40%,100% 75%,99.2% 100%,72% 99.2%,44% 100%,18% 99.3%,0 100%,.6% 62%,0 30%);
+}
+.clip:hover{transform:rotate(0) scale(1.025);z-index:5;box-shadow:4px 16px 30px rgba(60,40,20,.28)}
+.clip.wide{grid-column:span 2}
+.clip.feat{grid-column:span 2;grid-row:span 2;padding:34px 32px 24px}
+.tape{position:absolute;top:-11px;left:50%;width:96px;height:24px;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.clip-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid color-mix(in srgb,var(--fg) 25%,transparent)}
+.masthead{font-weight:800;font-size:15px;color:var(--ac);margin-right:auto}
+.mast-serif .masthead{font-family:Georgia,"Times New Roman",serif;font-style:italic}
+.mast-blackletter .masthead{font-family:"Old English Text MT","UnifrakturMaguntia",Georgia,serif;font-size:18px;font-weight:400;color:var(--fg)}
+.mast-sans .masthead{letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cat{color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:2px}
+.tier2{font-size:10px;border:1px solid currentColor;padding:2px 6px;opacity:.7}
+.clip h2{font-family:Georgia,"Noto Serif KR","Batang",serif;font-size:21px;line-height:1.32;font-weight:800;letter-spacing:-.01em;margin-bottom:6px;word-break:keep-all}
+.clip.feat h2{font-size:clamp(28px,3vw,38px);line-height:1.22;margin-bottom:10px}
+.orig{font-size:12px;font-style:italic;opacity:.6;margin-bottom:12px;line-height:1.4}
+.sum{list-style:none;counter-reset:s;margin:10px 0 14px}
+.sum li{counter-increment:s;position:relative;padding-left:24px;font-size:14.5px;line-height:1.62;margin-bottom:7px;word-break:keep-all}
+.clip.feat .sum li{font-size:16.5px;line-height:1.7}
+.sum li::before{content:counter(s);position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--ac);color:var(--bg);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.mast-blackletter .sum li::before,.wired .sum li::before{color:#fff}
+.clip-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;border-top:1px dashed color-mix(in srgb,var(--fg) 35%,transparent);padding-top:10px}
+.clip-foot a{color:var(--ac);font-weight:700;text-decoration:none}
+.mast-blackletter .clip-foot a{color:var(--fg)}
+.clip-foot a:hover{text-decoration:underline}
+.date{opacity:.6}
+.also{font-size:11.5px;opacity:.65;margin-top:7px}
+.note{margin-top:46px;text-align:center;font-size:12px;opacity:.65;line-height:1.7}
+@media (max-width:640px){.clip.wide,.clip.feat{grid-column:span 1;grid-row:auto}body{padding:28px 14px 60px}}
+@media print{
+  body{background:#fff;padding:0}
+  .clip{transform:none!important;box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--ac);break-inside:avoid;clip-path:none}
+  .tape{display:none}.hod{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead-top">
+    <div class="kicker">Daily AI Press Clipping · Tier-1 Sources</div>
+    <h1>AI 뉴스 클리핑</h1>
+  </div>
+  <div class="meta">
+    <span>📅 2026년 12월 28일 (월)</span>
+    <span>수집 범위: 2026-12-26 06:00 ~ 2026-12-28 06:00 KST (연휴·주말 기사 부족으로 48시간으로 확대 · Tier 1은 5건으로 기준 70% 미달 · RSS 차단으로 웹 검색 수집)</span>
+    <span>기사 10건 · Tier 1 5건</span>
+  </div>
+  <div class="hod"><b>오늘의 한 줄</b>미국 칩 수출통제법은 서명을 앞두고 대만 문제로 번졌고, 중국에서는 AI를 쓴 해킹이 결제업체 50여 곳을 덮쳤다.</div>
+  <main class="board">
+<article class="clip feat mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:1.35deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(1deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#d1493f">정책</span>
+  </header>
+  <h2>백악관 &quot;칩 법안, 中 대만 공격 부른다&quot;</h2>
+  <div class="orig">Exclusive: Trump warns chip bill could lead to World War III</div>
+  <ol class="sum"><li>트럼프 대통령을 대신해 공화당 의원들에게 &#x27;칩 수출통제법이 중국의 대만 공격을 불가피하게 만든다&#x27;는 문자가 갔다고 악시오스가 보도했다.</li><li>문자는 대만을 중국의 일부로 표현해 미국의 기존 입장과 어긋난다. 법안은 하원을 331 대 0으로 통과했고 상원에서도 반대가 없었다.</li><li>트럼프는 24일 서명하겠다고 했지만 서명 소식은 아직 확인되지 않았다. 거부하지 않으면 1월 1일께 자동 발효된다고 외신은 전했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/27/trump-china-taiwan-invasion" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · The Hill, LaPresse</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#222222;--ac:#fa6400;--rot:0.90deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(5deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Reuters</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>AI 해킹, 中 결제업체 50여 곳 뚫었다</h2>
+  <div class="orig">AI-powered hack hits over 50 Chinese payment firms, Caixin reports</div>
+  <ol class="sum"><li>AI를 쓴 해커들이 중국 결제업체 50여 곳의 정산 계좌에 침입했다고 차이신이 보도했고, 로이터가 이를 전했다.</li><li>내부 관리 시스템의 허점으로 은행에 송금 지시를 보내는 수법이다. 한 업체는 수백만 위안을 잃었다.</li><li>피해 업체명과 전체 피해액은 공개되지 않았다. 금융당국은 25일 각 기관에 방어 강화를 주문했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183" target="_blank" rel="noopener noreferrer">출처: Reuters ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · Caixin (원보도), Bangkok Post</div>
+</article>
+<article class="clip wide mast-serif" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#00205b;--rot:0.90deg">
+  <span class="tape" style="background:#c7e9a0cc;transform:translateX(-50%) rotate(-6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Nikkei Asia</span>
+    <span class="cat" style="background:#d98a00">반도체</span>
+  </header>
+  <h2>딥시크·문샷, 화웨이 칩으로 눈 돌린다</h2>
+  <div class="orig">China&#x27;s DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance</div>
+  <ol class="sum"><li>딥시크와 문샷AI 등 중국 AI 기업이 화웨이 칩 활용을 늘리고 있다고 닛케이아시아가 보도했다.</li><li>딥시크는 최신 모델을 엔비디아 GPU와 화웨이 어센드로 함께 학습시켰다고 밝혔다. 미국의 칩 규제가 배경이다.</li><li>두 칩의 학습 분담 비율은 공개되지 않았다. 엔비디아 없이도 최상위 모델을 만들 수 있는지는 아직 입증되지 않았다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance" target="_blank" rel="noopener noreferrer">출처: Nikkei Asia ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · 聯合報(udn)</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-1.80deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Korea Times</span>
+    <span class="cat" style="background:#d98a00">반도체</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>SK하이닉스, HBM4E 양산 앞당겼다</h2>
+  <div class="orig">SK hynix begins mass production of HBM4E</div>
+  <ol class="sum"><li>SK하이닉스가 AI용 메모리 HBM4E의 8단 32GB 제품 양산을 시작했다고 27일 발표했다.</li><li>당초 계획은 내년이었다. 회사는 핀당 속도가 16Gbps를 넘고 전력 효율은 HBM4보다 20% 이상 높다고 밝혔다.</li><li>초기 물량은 고객사 품질 검증용이며 고객사 이름은 공개하지 않았다. 삼성전자와의 차세대 HBM 경쟁이 관전 포인트다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e" target="_blank" rel="noopener noreferrer">출처: The Korea Times ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · The Korea Herald, Korea JoongAng Daily, SK hynix Newsroom</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.90deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">ABC News</span>
+    <span class="cat" style="background:#c2407e">사회</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>힌턴 &quot;AI 통제 못 하면 암울한 미래&quot;</h2>
+  <div class="orig">&#x27;Godfather of AI&#x27; warns world risks a &#x27;very bleak future&#x27; if AI isn&#x27;t adequately controlled</div>
+  <ol class="sum"><li>노벨상 수상자 제프리 힌턴이 ABC 방송에서 AI를 제대로 통제하지 못하면 &#x27;매우 암울한 미래&#x27;가 온다고 경고했다.</li><li>사이버 공격, AI로 설계한 바이러스, 대량 실업, 인간을 넘어선 AI의 지배를 위험으로 꼽았다.</li><li>그는 미국 식품의약국(FDA)이 약을 심사하듯 AI를 규제하자고 제안했다. 의료·교육에는 큰 도움이 될 수 있다고도 했다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111" target="_blank" rel="noopener noreferrer">출처: ABC News ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · KING 5</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:-0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(-4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Intercept</span>
+    <span class="cat" style="background:#d1493f">정책</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>美 퇴임 앞둔 관료들, 데이터센터 무더기 승인</h2>
+  <div class="orig">Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats</div>
+  <ol class="sum"><li>텍사스·조지아·오하이오·앨라배마에서 물러날 공직자들이 AI 데이터센터 허가와 감세를 서두르고 있다고 인터셉트가 보도했다.</li><li>텍사스 주지사는 재선 실패 후 환경 허가 중단을 풀었다. 앨라배마의 한 카운티는 27억 달러 감세를 승인했다.</li><li>11월 주민투표 41건 중 40건에서 데이터센터가 거부되거나 제한됐다. 새 주지사들이 공약한 &#x27;일시 중단&#x27;이 다음 변수다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/" target="_blank" rel="noopener noreferrer">출처: The Intercept ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  <div class="also">함께 보도 · The Next Web</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#ffffff;--fg:#1d1d1d;--ac:#2a62f4;--rot:-0.45deg">
+  <span class="tape" style="background:#9fd3c7cc;transform:translateX(-50%) rotate(-7deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Axios</span>
+    <span class="cat" style="background:#7a3fd1">기술</span>
+  </header>
+  <h2>먼저 말 거는 AI 비서 시대 온다</h2>
+  <div class="orig">AI is done waiting for your prompts, heralding a new era</div>
+  <ol class="sum"><li>AI가 사용자의 질문을 기다리지 않고 먼저 말을 거는 방향으로 바뀌고 있다고 악시오스가 분석했다.</li><li>구글 제미나이 에이전트는 미납 고지서와 겹친 일정을 알려 주고, MS 코파일럿은 처리할 업무를 미리 챙긴다.</li><li>악시오스는 나설 때와 빠질 때를 가리는 능력이 관건이라고 봤다. 광고가 붙으면 누구를 위한 제안인지도 문제가 된다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.axios.com/2026/12/27/proactive-ai-agents-prompts" target="_blank" rel="noopener noreferrer">출처: Axios ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  
+</article>
+<article class="clip wide mast-blackletter" style="--bg:#fcfcfc;--fg:#111111;--ac:#111111;--rot:-1.35deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(3deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">The Washington Post</span>
+    <span class="cat" style="background:#c2407e">사회</span>
+  </header>
+  <h2>AI 진료기록이 &#x27;깜짝 청구서&#x27; 부른다</h2>
+  <div class="orig">How doctors&#x27; AI note-takers can generate surprise bills for patients</div>
+  <ol class="sum"><li>진료 대화를 받아 적는 AI 때문에 환자가 예상 못 한 청구서를 받을 수 있다고 KFF헬스뉴스가 보도했고, 워싱턴포스트도 실었다.</li><li>무료 검진에서 임신 계획을 말한 환자에게 700달러 넘게 청구된 사례가 나왔다. AI가 사소한 말까지 기록하는 점이 배경으로 꼽혔다.</li><li>소수 사례 중심이고 AI가 청구의 직접 원인인지는 입증되지 않았다. 관련 업체 옵텀은 청구 판단은 사람이 한다고 밝혔다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html" target="_blank" rel="noopener noreferrer">출처: The Washington Post ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  <div class="also">함께 보도 · KFF Health News (원보도)</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.45deg">
+  <span class="tape" style="background:#b8c0ffcc;transform:translateX(-50%) rotate(4deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">Windows Latest</span>
+    <span class="cat" style="background:#2f6fde">기업</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>MS &quot;AI가 짠 앱, 윈도우 수억 대에 탑재&quot;</h2>
+  <div class="orig">Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default</div>
+  <ol class="sum"><li>마이크로소프트가 AI 에이전트로 대부분 개발한 사진 갤러리가 윈도우11 PC 수억 대에서 기본으로 쓰인다고 밝혔다.</li><li>시제품은 5주 만에 나왔다. 원드라이브와 셰어포인트 개발에도 AI를 쓰지만 배포 전에는 사람이 승인한다.</li><li>고친 버그를 AI가 되살리는 일이 반복돼 검증이 새 병목이 됐다. &#x27;수억 대&#x27;는 회사 측 수치다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/" target="_blank" rel="noopener noreferrer">출처: Windows Latest ↗</a>
+    <span class="date">2026-12-27</span>
+  </footer>
+  <div class="also">함께 보도 · Digital Trends</div>
+</article>
+<article class="clip  mast-sans" style="--bg:#fffdf7;--fg:#222222;--ac:#555555;--rot:0.45deg">
+  <span class="tape" style="background:#f4a7b9cc;transform:translateX(-50%) rotate(6deg)"></span>
+  <header class="clip-head">
+    <span class="masthead">crypto.news</span>
+    <span class="cat" style="background:#7a3fd1">기술</span><span class="tier2">Tier 2</span>
+  </header>
+  <h2>튀르키예 거래소 &quot;AI 해킹에 1358만 달러 피해&quot;</h2>
+  <div class="orig">Paribu links $13.58M crypto hack to advanced AI that reduced months of analysis to minutes</div>
+  <ol class="sum"><li>튀르키예 암호화폐 거래소 파리부가 22일 해킹으로 약 1358만 달러를 잃었다는 예비 조사 결과를 26일 내놨다.</li><li>외부 보안 제품의 취약점이 침입 경로였고, 무단 출금 39건이 이뤄졌다. 고객 잔액은 피해가 없다고 회사는 밝혔다.</li><li>AI 사용은 공격 속도와 정밀함을 근거로 한 회사 측 추정이다. 어떤 모델이 쓰였는지는 확인되지 않았다.</li></ol>
+  <footer class="clip-foot">
+    <a href="https://crypto.news/paribu-crypto-hack-13m-advanced-ai-investigation/" target="_blank" rel="noopener noreferrer">출처: crypto.news ↗</a>
+    <span class="date">2026-12-26</span>
+  </footer>
+  <div class="also">함께 보도 · KuCoin News</div>
+</article></main>
+  <div class="note">
+    출처 매체: ABC News · Axios · Nikkei Asia · Reuters · The Intercept · The Korea Times · The Washington Post · Windows Latest · crypto.news<br>
+    요약은 각 매체 보도를 바탕으로 재작성한 것이며, 원문은 각 카드의 링크에서 확인하세요.
+  </div>
+</div>
+</body>
+</html>
